@@ -1,6 +1,6 @@
 {
   "name": "create-sakurakit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Create a Next.js project with SakuraKit: components, theming, any language, SEO, forms and security, ready from day one.",
   "keywords": [
     "create",
