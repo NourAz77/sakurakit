@@ -21,6 +21,7 @@ test("creates a project with the defaults", () => {
   assert.equal(JSON.parse(read("my-app", "package-lock.json")).name, "my-app");
   assert.match(read("my-app", "src/lib/site.ts"), /LANGUAGES: .* = \["en"\];/);
   assert.match(read("my-app", "src/lib/site.ts"), /GRADIENTS: boolean = true/);
+  assert.match(read("my-app", "src/app/icon.svg"), /linearGradient/);
   assert.match(read("my-app", ".env.local"), /^SESSION_SECRET=.{44}$/m);
   assert.match(read("my-app", ".gitignore"), /\.env\*/);
   assert.deepEqual(readdirSync(join(work, "my-app/src/messages")), ["en.json"]);
@@ -39,6 +40,8 @@ test("applies languages, plain colors and no demo", () => {
   assert.match(site, /= \["fr", "ja", "es"\];/);
   assert.match(site, /GRADIENTS: boolean = false/);
   assert.match(site, /SITE_KEY = "mon-projet"/);
+  assert.doesNotMatch(read("Mon Projet", "src/app/icon.svg"), /gradient|url\(/i);
+  assert.match(read("Mon Projet", "src/app/icon.svg"), /fill="#7c3aed"/);
   assert.deepEqual(readdirSync(join(work, "Mon Projet/src/messages")).sort(), ["en.json", "fr.json", "ja.json"]);
   assert.equal(JSON.parse(read("Mon Projet", "src/messages/fr.json")).metadata.title, "Mon Projet");
   assert.equal(JSON.parse(read("Mon Projet", "src/messages/fr.json")).cookies.rows[0].name, "mon-projet_sid");

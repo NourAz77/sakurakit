@@ -1,6 +1,8 @@
 import { Suspense } from "react";
+import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Container, NavMenu } from "sakurakit-ui/next";
+import icon from "@/app/icon.svg";
 import { CurrentNavMenu, LanguageSwitch, ThemeToggle } from "@/components/molecules";
 import { getLanguageName } from "@/i18n/locales";
 import { Link } from "@/i18n/navigation";
@@ -22,7 +24,7 @@ const Header = () => {
     <header className="sticky top-0 z-40 border-b border-border/70 bg-surface/85 backdrop-blur-lg">
       <Container className="flex flex-wrap items-center gap-x-6 pt-3 md:py-2">
         <Link href="/" className="flex shrink-0 items-center gap-2.5 font-heading text-lg font-bold text-heading">
-          <span aria-hidden className="size-6 rounded-lg bg-brand" />
+          <Image src={icon} alt="" loading="eager" className="size-8" />
           {tMeta("title")}
         </Link>
         <div className="order-last w-full min-w-0 md:order-none md:w-auto md:flex-1">

@@ -125,6 +125,7 @@ export const createProject = ({ template, target, languages, gradients, demo, pa
     [/GRADIENTS: boolean = \w+/, `GRADIENTS: boolean = ${gradients}`],
     [/TIME_ZONE = ".*?"/, `TIME_ZONE = "${timeZone}"`],
   );
+  if (!gradients) edit("src/app/icon.svg", [/<defs>.*<\/defs>/, ""], ["url(#g)", "#7c3aed"]);
   edit("docker-compose.yml", ["IMAGE_NAME:-sakurakit", `IMAGE_NAME:-${slug}`]);
 
   const kept = new Set(["en", ...languages]);

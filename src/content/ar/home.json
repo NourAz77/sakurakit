@@ -254,28 +254,28 @@
       "rows": [
         {
           "id": "1",
-          "name": "Emma Wilson",
+          "name": "Aurora Drøm",
           "role": "التصميم",
           "status": "active",
           "progress": 82
         },
         {
           "id": "2",
-          "name": "Lucas Moreau",
+          "name": "Nour",
           "role": "التطوير",
           "status": "away",
-          "progress": 56
+          "progress": 69
         },
         {
           "id": "3",
-          "name": "Sarah Martin",
+          "name": "Serenity Butterfly",
           "role": "إدارة المنتج",
           "status": "active",
           "progress": 94
         },
         {
           "id": "4",
-          "name": "Oliver Grant",
+          "name": "Sakura Shimizu",
           "role": "التطوير",
           "status": "offline",
           "progress": 23

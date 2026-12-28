@@ -254,28 +254,28 @@
       "rows": [
         {
           "id": "1",
-          "name": "Emma Wilson",
+          "name": "Aurora Drøm",
           "role": "デザイナー",
           "status": "active",
           "progress": 82
         },
         {
           "id": "2",
-          "name": "Lucas Moreau",
+          "name": "Nour",
           "role": "開発者",
           "status": "away",
-          "progress": 56
+          "progress": 69
         },
         {
           "id": "3",
-          "name": "Sarah Martin",
+          "name": "Serenity Butterfly",
           "role": "プロダクトオーナー",
           "status": "active",
           "progress": 94
         },
         {
           "id": "4",
-          "name": "Oliver Grant",
+          "name": "Sakura Shimizu",
           "role": "開発者",
           "status": "offline",
           "progress": 23

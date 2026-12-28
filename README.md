@@ -38,8 +38,7 @@ Then make it yours:
 | Gradients or plain colors | `GRADIENTS` in `src/lib/site.ts` |
 | Colors | the tokens at the top of `src/app/globals.css` (light, dark, print) |
 | Fonts | `src/app/[locale]/layout.tsx` |
-| Logo | put it in `public/images/` and use `<Logo>` in `Header` / `Footer` (both show the title as text by default) |
-| Favicon | add `src/app/icon.png` |
+| Logo and browser tab icon | replace `src/app/icon.svg`: the header and the tab both use it |
 | Home page | replace the component showcase in `src/app/[locale]/page.tsx` (or move it to a `/components` page as a reference) |
 
 Delete what you don't need. The component showcase is `organisms/ComponentShowcase` and `src/content/*/home.json`; the contact example is `organisms/ContactForm`, `lib/forms/contact.ts`,
