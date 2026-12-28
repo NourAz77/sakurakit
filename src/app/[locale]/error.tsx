@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Button, EmptyState } from "sakuraui/next";
+import { Button, EmptyState } from "@sakurakit/ui/next";
 import { PageTemplate } from "@/components/templates";
 
 type ErrorPageProps = {

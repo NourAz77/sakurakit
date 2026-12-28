@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Button, Container } from "sakuraui/next";
+import { Button, Container } from "@sakurakit/ui/next";
 import { Link, usePathname } from "@/i18n/navigation";
 import { saveConsent } from "@/lib/consent";
 import { useConsent } from "@/lib/useConsent";

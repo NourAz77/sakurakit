@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { Heading, Text } from "sakuraui/next";
+import { Heading, Text } from "@sakurakit/ui/next";
 
 type DocSectionProps = {
   id: string;

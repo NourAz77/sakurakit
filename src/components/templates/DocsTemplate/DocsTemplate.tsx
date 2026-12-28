@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { Container } from "sakuraui/next";
+import { Container } from "@sakurakit/ui/next";
 
 type DocsTemplateProps = {
   sidebar: ReactNode;

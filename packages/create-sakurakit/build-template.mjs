@@ -32,9 +32,9 @@ if (!process.argv.includes("--clean")) {
   change("package.json", local, (text) => text.replace(local, `^${version}`));
   change(renamed["package-lock.json"], local, (text) => {
     const lock = JSON.parse(text);
-    lock.packages[""].dependencies.sakuraui = `^${version}`;
+    lock.packages[""].dependencies["@sakurakit/ui"] = `^${version}`;
     delete lock.packages["packages/sakuraui"];
-    delete lock.packages["node_modules/sakuraui"];
+    delete lock.packages["node_modules/@sakurakit/ui"];
     return `${JSON.stringify(lock, null, 2)}\n`;
   });
   change("Dockerfile", "packages/sakuraui", (text) => text.replace(/^COPY .*packages\/sakuraui.*\n/gm, ""));

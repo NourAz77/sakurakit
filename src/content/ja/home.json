@@ -2,7 +2,7 @@
   "hero": {
     "badge": "v1 · Next.js 16",
     "title": "SakuraKit でもっと速く開発",
-    "text": "以下のコンポーネントはすべてすぐに使えます。sakuraui/next からインポートし、テキストを props で渡すだけで、テーマ、ダークモード、文字の方向に対応します。",
+    "text": "以下のコンポーネントはすべてすぐに使えます。@sakurakit/ui/next からインポートし、テキストを props で渡すだけで、テーマ、ダークモード、文字の方向に対応します。",
     "primaryCta": "コンポーネントを見る",
     "secondaryCta": "お問い合わせフォームを試す",
     "tertiaryCta": "仕組み"

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Button, Tag } from "sakuraui/next";
+import { Button, Tag } from "@sakurakit/ui/next";
 
 type TagsDemoProps = {
   tags: string[];

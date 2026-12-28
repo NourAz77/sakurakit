@@ -28,7 +28,7 @@ npm run dev
 | | |
 |---|---|
 | **Stack** | Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4 |
-| **Components** | About 40 from [SakuraUI](https://www.npmjs.com/package/sakuraui), with light and dark mode |
+| **Components** | About 40 from [SakuraUI](https://www.npmjs.com/package/@sakurakit/ui), with light and dark mode |
 | **Languages** | Any language, right-to-left included. English, French, Arabic, Japanese and Chinese are already translated |
 | **SEO** | Metadata, Open Graph image, sitemap, robots and hreflang links |
 | **Security** | Security headers, a signed anonymous session, origin checks and rate limiting |

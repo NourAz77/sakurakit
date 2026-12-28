@@ -1,5 +1,5 @@
 import { useTranslations } from "next-intl";
-import { EmptyState, LinkButton } from "sakuraui/next";
+import { EmptyState, LinkButton } from "@sakurakit/ui/next";
 import { PageTemplate } from "@/components/templates";
 
 const NotFound = () => {

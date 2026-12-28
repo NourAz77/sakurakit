@@ -1,6 +1,6 @@
 import { cacheLife } from "next/cache";
 import { getTranslations } from "next-intl/server";
-import { Container, EmailLink, Icon } from "sakuraui/next";
+import { Container, EmailLink, Icon } from "@sakurakit/ui/next";
 import { Link } from "@/i18n/navigation";
 import { CONTACT_EMAIL, footerLinks } from "@/lib/site";
 

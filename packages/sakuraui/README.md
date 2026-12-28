@@ -13,14 +13,14 @@
 ## Start
 
 ```bash
-npm install sakuraui
+npm install @sakurakit/ui
 ```
 
 Import the styles once, then use the components:
 
 ```jsx
-import "sakuraui/styles.css";
-import { Button, Card, Heading } from "sakuraui";
+import "@sakurakit/ui/styles.css";
+import { Button, Card, Heading } from "@sakurakit/ui";
 
 export const Welcome = () => (
   <Card>
@@ -30,12 +30,12 @@ export const Welcome = () => (
 );
 ```
 
-In Next.js, import the components from `sakuraui/next` instead:
+In Next.js, import the components from `@sakurakit/ui/next` instead:
 
 | Your app | Import from | Images | Links | Needs |
 |---|---|---|---|---|
-| React (Vite and others) | `sakuraui` | `<img>` | `<a>` | React 18 or later |
-| Next.js | `sakuraui/next` | `next/image` | `next/link` | Next.js 15 or later |
+| React (Vite and others) | `@sakurakit/ui` | `<img>` | `<a>` | React 18 or later |
+| Next.js | `@sakurakit/ui/next` | `next/image` | `next/link` | Next.js 15 or later |
 
 The components are the same in both. Want a whole Next.js project instead of only components? See
 [create-sakurakit](https://www.npmjs.com/package/create-sakurakit).
@@ -48,8 +48,8 @@ Set `data-theme` on `<html>` to `light`, `dark` or `system`. Without it, the the
 In Next.js, add `ThemeScript` to the root layout. It applies the saved theme before the page appears.
 
 ```jsx
-import "sakuraui/styles.css";
-import { ThemeScript } from "sakuraui/next";
+import "@sakurakit/ui/styles.css";
+import { ThemeScript } from "@sakurakit/ui/next";
 
 export default function RootLayout({ children }) {
   return (
@@ -98,8 +98,8 @@ Import the styles in a layer, so that your own classes can change a component:
 
 ```css
 @import "tailwindcss";
-@import "sakuraui/styles.css" layer(components);
-@import "sakuraui/tailwind.css";
+@import "@sakurakit/ui/styles.css" layer(components);
+@import "@sakurakit/ui/tailwind.css";
 ```
 
 The last line is optional. It adds the theme to Tailwind: `bg-primary`, `text-heading`, `border-border`, `bg-brand`, `shadow-card`,
@@ -115,7 +115,7 @@ Outside Next.js, links are normal `<a>` elements. To use a router, give `UIProvi
 
 ```jsx
 import { Link } from "react-router";
-import { UIProvider } from "sakuraui";
+import { UIProvider } from "@sakurakit/ui";
 
 const RouterLink = ({ href, ...props }) => <Link to={href} {...props} />;
 

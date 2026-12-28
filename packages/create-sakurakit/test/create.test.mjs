@@ -27,7 +27,7 @@ test("creates a project with the defaults", () => {
   assert.doesNotMatch(read("my-app", "package.json"), /NODE_OPTIONS/);
   assert.ok(!existsSync(join(work, "my-app/packages")));
   assert.ok(!existsSync(join(work, "my-app/brand")));
-  assert.match(JSON.parse(read("my-app", "package.json")).dependencies.sakuraui, /^\^\d/);
+  assert.match(JSON.parse(read("my-app", "package.json")).dependencies["@sakurakit/ui"], /^\^\d/);
   assert.doesNotMatch(read("my-app", "package-lock.json"), /packages\/sakuraui/);
   assert.doesNotMatch(read("my-app", "Dockerfile"), /sakuraui/);
 });

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Alert, Button, ConfirmDialog, Dropdown, type DropdownItem, Icon, Modal, Tooltip } from "sakuraui/next";
+import { Alert, Button, ConfirmDialog, Dropdown, type DropdownItem, Icon, Modal, Tooltip } from "@sakurakit/ui/next";
 
 type OverlaysDemoProps = {
   content: {
