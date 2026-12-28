@@ -13,7 +13,7 @@ rmSync(template, { recursive: true, force: true });
 if (!process.argv.includes("--clean")) {
   const files = execFileSync("git", ["ls-files", "-z", "--cached", "--others", "--exclude-standard"], { cwd: root, encoding: "utf8" })
     .split("\0")
-    .filter((file) => file && !/^(packages|brand)\//.test(file) && file !== "LICENSE" && existsSync(join(root, file)));
+    .filter((file) => file && !/^(packages|brand|\.github)\//.test(file) && file !== "LICENSE" && existsSync(join(root, file)));
 
   for (const file of files) {
     const target = join(template, renamed[file] ?? file);
