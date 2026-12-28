@@ -1,4 +1,4 @@
-import { Avatar, Badge, Band, buttonClasses, Container, Heading, Icon, LinkButton, Progress, Switch } from "@sakurakit/ui/next";
+import { Avatar, Badge, Band, buttonClasses, Container, Heading, Icon, LinkButton, Progress, Switch } from "sakurakit-ui/next";
 import type { HomeContent } from "@/lib/content";
 
 type HomeHeroProps = {

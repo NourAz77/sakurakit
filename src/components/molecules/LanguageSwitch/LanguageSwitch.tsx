@@ -1,7 +1,7 @@
 "use client";
 
 import { useLocale } from "next-intl";
-import { Icon, Select } from "@sakurakit/ui/next";
+import { Icon, Select } from "sakurakit-ui/next";
 import { getPathname, usePathname } from "@/i18n/navigation";
 
 type LanguageSwitchProps = {

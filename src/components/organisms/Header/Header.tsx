@@ -1,6 +1,6 @@
 import { Suspense } from "react";
 import { useTranslations } from "next-intl";
-import { Container, NavMenu } from "@sakurakit/ui/next";
+import { Container, NavMenu } from "sakurakit-ui/next";
 import { CurrentNavMenu, LanguageSwitch, ThemeToggle } from "@/components/molecules";
 import { getLanguageName } from "@/i18n/locales";
 import { Link } from "@/i18n/navigation";

@@ -2,7 +2,7 @@
   "hero": {
     "badge": "v1 · Next.js 16",
     "title": "用 SakuraKit 更快地构建",
-    "text": "下面的所有组件都可以直接使用：从 @sakurakit/ui/next 导入，通过 props 传入文字，即可自动适配主题、深色模式和文字方向。",
+    "text": "下面的所有组件都可以直接使用：从 sakurakit-ui/next 导入，通过 props 传入文字，即可自动适配主题、深色模式和文字方向。",
     "primaryCta": "浏览组件",
     "secondaryCta": "试用联系表单",
     "tertiaryCta": "工作原理"

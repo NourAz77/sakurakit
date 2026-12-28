@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { Container } from "@sakurakit/ui/next";
+import { Container } from "sakurakit-ui/next";
 
 type PageTemplateProps = {
   children: ReactNode;

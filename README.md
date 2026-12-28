@@ -7,12 +7,12 @@ A Next.js starter: the structure, conventions and plumbing every project needs, 
 | Folder | What it is |
 |---|---|
 | `src` | The starter that `create-sakurakit` copies |
-| `packages/sakuraui` | The component library. The starter uses it through `@sakurakit/ui/next` |
+| `packages/sakuraui` | The component library. The starter uses it through `sakurakit-ui/next` |
 | `packages/create-sakurakit` | The project builder |
 | `brand` | The logos. They are not copied into new projects |
 
 `npm install` builds SakuraUI. After changing one of its components, run `npm run build --prefix packages/sakuraui`.
-Publish `@sakurakit/ui` before `create-sakurakit`: new projects install it from npm.
+Publish `sakurakit-ui` before `create-sakurakit`: new projects install it from npm.
 
 ### Contributing
 
@@ -56,7 +56,7 @@ Delete what you don't need. The component showcase is `organisms/ComponentShowca
 
 ## Stack
 
-Next.js 16 (App Router, Cache Components, `proxy.ts`) · TypeScript · Tailwind CSS 4 · [SakuraUI](https://www.npmjs.com/package/@sakurakit/ui) · next-intl (any language, RTL included) ·
+Next.js 16 (App Router, Cache Components, `proxy.ts`) · TypeScript · Tailwind CSS 4 · [SakuraUI](https://www.npmjs.com/package/sakurakit-ui) · next-intl (any language, RTL included) ·
 Zustand · react-hook-form + zod.
 
 ## What's included
@@ -113,7 +113,7 @@ src/
 - **TypeScript + arrow functions everywhere.** `const Button = () => …` then `export default Button`. ESLint enforces it.
 - **One folder per component**: `Button/Button.tsx` + `Button/index.ts`, and add it to the level's `index.ts`.
   Import from the level: `import { PageHeader } from "@/components/molecules"`.
-- **Buttons, cards, forms and other basics come from SakuraUI**: `import { Button } from "@sakurakit/ui/next"`.
+- **Buttons, cards, forms and other basics come from SakuraUI**: `import { Button } from "sakurakit-ui/next"`.
   Change them with `className` or the color tokens. For something different, add your own component in `atoms` or `molecules`.
 - **Atoms and molecules never translate.** They get their text through props.
   Organisms and pages call `useTranslations` / `getTranslations` and pass plain strings down.

@@ -18,7 +18,7 @@ const demoPaths = [
 
 const plainHomePage = `import type { Metadata } from "next";
 import { getLocale, getTranslations } from "next-intl/server";
-import { Band, Container, Heading } from "@sakurakit/ui/next";
+import { Band, Container, Heading } from "sakurakit-ui/next";
 import { JsonLd } from "@/components/atoms";
 import { getContent } from "@/lib/content";
 import { pageMetadata } from "@/lib/seo";

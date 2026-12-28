@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { Container, Heading } from "@sakurakit/ui/next";
+import { Container, Heading } from "sakurakit-ui/next";
 import Breadcrumbs from "../Breadcrumbs";
 
 type PageHeaderProps = {

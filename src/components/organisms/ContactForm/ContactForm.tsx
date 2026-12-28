@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useTranslations } from "next-intl";
-import { Alert, Button, Card, FormField, Input, Textarea } from "@sakurakit/ui/next";
+import { Alert, Button, Card, FormField, Input, Textarea } from "sakurakit-ui/next";
 import { browserApi } from "@/lib/api/browser";
 import { ApiError } from "@/lib/api/http";
 import { CONTACT_LIMITS, type ContactErrorKey, contactSchema, type ContactValues } from "@/lib/forms/contact";

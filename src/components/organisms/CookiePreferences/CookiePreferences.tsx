@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useTranslations } from "next-intl";
-import { Alert, Button, Card, Heading, Text } from "@sakurakit/ui/next";
+import { Alert, Button, Card, Heading, Text } from "sakurakit-ui/next";
 import { type Consent, saveConsent } from "@/lib/consent";
 import { useConsent } from "@/lib/useConsent";
 

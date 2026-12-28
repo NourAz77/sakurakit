@@ -2,7 +2,7 @@
   "hero": {
     "badge": "v1 · Next.js 16",
     "title": "Build faster with SakuraKit",
-    "text": "Every component below is ready to use: import it from @sakurakit/ui/next, pass your text through props, and it follows the theme, dark mode and RTL.",
+    "text": "Every component below is ready to use: import it from sakurakit-ui/next, pass your text through props, and it follows the theme, dark mode and RTL.",
     "primaryCta": "Browse components",
     "secondaryCta": "Try the contact form",
     "tertiaryCta": "How it works"

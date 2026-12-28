@@ -29,7 +29,7 @@ import {
   Tabs,
   Text,
   Textarea,
-} from "@sakurakit/ui/next";
+} from "sakurakit-ui/next";
 import { Breadcrumbs, DocSection } from "@/components/molecules";
 import type { HomeContent } from "@/lib/content";
 import OverlaysDemo from "./OverlaysDemo";

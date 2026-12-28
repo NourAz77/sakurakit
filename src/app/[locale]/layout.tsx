@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { IBM_Plex_Sans_Arabic, Inter, Sora } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getLocale, getMessages, getTranslations } from "next-intl/server";
-import { ThemeScript } from "@sakurakit/ui/next";
+import { ThemeScript } from "sakurakit-ui/next";
 import { CookieBanner, Footer, Header } from "@/components/organisms";
 import { SiteTemplate } from "@/components/templates";
 import LinkProvider from "@/i18n/LinkProvider";

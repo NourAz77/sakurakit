@@ -1,6 +1,6 @@
 "use client";
 
-import { ThemeToggle as Toggle } from "@sakurakit/ui/next";
+import { ThemeToggle as Toggle } from "sakurakit-ui/next";
 import { preferencesAllowed, THEME_KEY } from "@/lib/consent";
 
 type ThemeToggleProps = {

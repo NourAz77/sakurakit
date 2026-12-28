@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
-import { Card, Text } from "@sakurakit/ui/next";
+import { Card, Text } from "sakurakit-ui/next";
 import { PageHeader } from "@/components/molecules";
 import { CookiePreferences } from "@/components/organisms";
 import { PageTemplate } from "@/components/templates";

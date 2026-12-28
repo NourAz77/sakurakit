@@ -1,6 +1,6 @@
 @import "tailwindcss";
-@import "@sakurakit/ui/styles.css" layer(components);
-@import "@sakurakit/ui/tailwind.css";
+@import "sakurakit-ui/styles.css" layer(components);
+@import "sakurakit-ui/tailwind.css";
 
 :root {
   --sakura-background: light-dark(#fbf8fe, #0f0a18);

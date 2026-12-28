@@ -1,4 +1,4 @@
-import { Heading, Icon, Text } from "@sakurakit/ui/next";
+import { Heading, Icon, Text } from "sakurakit-ui/next";
 import { DocSection } from "@/components/molecules";
 import type { HomeContent } from "@/lib/content";
 

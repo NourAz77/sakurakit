@@ -1,6 +1,6 @@
 import type { ComponentProps } from "react";
 import { useLocale } from "next-intl";
-import { Breadcrumbs as BreadcrumbList } from "@sakurakit/ui/next";
+import { Breadcrumbs as BreadcrumbList } from "sakurakit-ui/next";
 import { JsonLd } from "@/components/atoms";
 import { absoluteUrl } from "@/lib/siteUrl";
 
