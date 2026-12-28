@@ -1,0 +1,598 @@
+{
+  "hero": {
+    "badge": "v1 · Next.js 16",
+    "title": "ابنِ مشاريعك أسرع مع SakuraKit",
+    "text": "كل المكوّنات أدناه جاهزة للاستخدام: استوردها من \u2066sakuraui/next\u2069، ومرّر نصوصك عبر الخصائص، وستتبع تلقائيًا الألوان والوضع الداكن واتجاه الكتابة.",
+    "primaryCta": "تصفّح المكوّنات",
+    "secondaryCta": "جرّب نموذج الاتصال",
+    "tertiaryCta": "كيف يعمل"
+  },
+  "sidebar": {
+    "label": "في هذه الصفحة",
+    "components": "المكوّنات",
+    "guides": "كيف يعمل",
+    "copy": "طريقة الاستخدام",
+    "files": "الملفات"
+  },
+  "sections": {
+    "buttons": {
+      "title": "الأزرار",
+      "description": "أربعة أنماط وثلاثة أحجام. استخدم LinkButton للتنقّل وButton للإجراءات. تعرض الخاصية loading مؤشّر تحميل وتعطّل الزر.",
+      "code": "<Button variant=\"primary\" size=\"md\" loading={isSaving}>Save</Button>\n<LinkButton href=\"/contact\" variant=\"secondary\">Contact</LinkButton>",
+      "labels": {
+        "primary": "أساسي",
+        "secondary": "ثانوي",
+        "ghost": "شفاف",
+        "danger": "خطر",
+        "small": "صغير",
+        "medium": "متوسط",
+        "large": "كبير",
+        "loading": "جارٍ الحفظ…",
+        "disabled": "معطّل",
+        "link": "زر رابط",
+        "icon": "مع أيقونة"
+      }
+    },
+    "badges": {
+      "title": "الشارات والوسوم",
+      "description": "تُظهر الشارات حالة ما، وتُظهر الوسوم اختيارات يمكن إزالتها مثل عوامل التصفية.",
+      "code": "<Badge tone=\"success\">Paid</Badge>\n<Tag onRemove={() => remove(id)} removeLabel=\"Remove\">React</Tag>",
+      "labels": {
+        "neutral": "محايد",
+        "primary": "أساسي",
+        "info": "معلومة",
+        "success": "نجاح",
+        "warning": "تحذير",
+        "danger": "خطر"
+      },
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind",
+        "Zustand",
+        "Zod"
+      ],
+      "remove": "إزالة",
+      "restore": "استعادة الوسوم"
+    },
+    "alerts": {
+      "title": "التنبيهات",
+      "description": "رسائل توضيحية حسب السياق. تُعلن قارئات الشاشة تنبيه danger فورًا، أما بقية الأنواع فدون مقاطعة.",
+      "code": "<Alert tone=\"warning\">Your session expires in 5 minutes.</Alert>\n<Note>Prices include taxes.</Note>",
+      "items": {
+        "info": "يتوفر إصدار جديد. حدّث الصفحة للحصول عليه.",
+        "success": "تم حفظ تغييراتك.",
+        "warning": "تنتهي جلستك خلال 5 دقائق.",
+        "danger": "تعذّرت معالجة طلبك. يُرجى المحاولة مرة أخرى."
+      },
+      "note": "المكوّن Note تلميح أخف، لنص مساعد بجانب نموذج أو سعر."
+    },
+    "typography": {
+      "title": "النصوص والخطوط",
+      "description": "يأخذ Heading حجمه من مستواه، ويمكنك تغييره بالخاصية size عندما يختلف ترتيب العناوين عن الشكل المطلوب. ويتحكم Text في الحجم واللون.",
+      "code": "<Heading level={2}>Section</Heading>\n<Text size=\"sm\" tone=\"muted\">Supporting text</Text>",
+      "headings": [
+        "عنوان من المستوى 1",
+        "عنوان من المستوى 2",
+        "عنوان من المستوى 3",
+        "عنوان من المستوى 4"
+      ],
+      "lead": "فقرة تمهيدية: نص أكبر يقدّم صفحة أو قسمًا.",
+      "body": "نص المتن هو نمط الفقرات الافتراضي. قراءته مريحة في النصوص الطويلة، ويتكيّف ارتفاع أسطره مع العربية.",
+      "muted": "نص خافت، للتواريخ والتلميحات والمعلومات الثانوية.",
+      "danger": "نص خطر، للأخطاء داخل الصفحة.",
+      "success": "نص نجاح، للتأكيدات داخل الصفحة."
+    },
+    "forms": {
+      "title": "النماذج",
+      "description": "يضيف FormField التسمية وعلامة الحقل المطلوب والتلميح أو رسالة الخطأ، ويربطها بالحقل لتسهيل الوصول.",
+      "code": "<FormField label=\"E-mail\" htmlFor=\"email\" required error={error}>\n  <Input id=\"email\" type=\"email\" invalid={Boolean(error)} />\n</FormField>",
+      "labels": {
+        "name": "الاسم الكامل",
+        "email": "البريد الإلكتروني",
+        "country": "البلد",
+        "message": "الرسالة",
+        "plan": "الباقة",
+        "planBasic": "أساسية",
+        "planPro": "احترافية",
+        "planTeam": "فريق",
+        "terms": "أوافق على الشروط",
+        "notifications": "إشعارات البريد الإلكتروني",
+        "disabled": "حقل معطّل",
+        "submit": "إرسال"
+      },
+      "placeholders": {
+        "name": "Jane Doe",
+        "email": "name@example.com",
+        "message": "اكتب شيئًا…",
+        "disabled": "غير قابل للتعديل"
+      },
+      "hint": "لن نشارك بريدك الإلكتروني أبدًا.",
+      "error": "يُرجى إدخال بريد إلكتروني صحيح.",
+      "countries": [
+        "تونس",
+        "فرنسا",
+        "المغرب",
+        "الجزائر",
+        "كندا"
+      ]
+    },
+    "cards": {
+      "title": "البطاقات",
+      "description": "المكوّن Card هو السطح الأساسي. ادمجه مع أي عنصر، واستخدم \u2066as=\"article\"\u2069 أو \u2066as=\"li\"\u2069 لاختيار الوسم المناسب.",
+      "code": "<Card as=\"article\" className=\"flex flex-col gap-3\">…</Card>",
+      "items": [
+        {
+          "icon": "globe",
+          "badge": "اللغات",
+          "title": "متعدد اللغات",
+          "text": "اللغة في الرابط، ودعم الكتابة من اليمين إلى اليسار، ومفاتيح ترجمة يتحقق منها TypeScript."
+        },
+        {
+          "icon": "moon",
+          "badge": "المظهر",
+          "title": "فاتح وداكن",
+          "text": "ألوان من متغيّرات CSS، تتبع إعداد النظام دون وميض عند التحميل."
+        },
+        {
+          "icon": "lock",
+          "badge": "الأمان",
+          "title": "آمن افتراضيًا",
+          "text": "ترويسات أمان، وجلسة موقّعة، وتحقق من مصدر الطلب."
+        }
+      ],
+      "action": "اعرف المزيد"
+    },
+    "tabs": {
+      "title": "علامات التبويب",
+      "description": "تعمل بلوحة المفاتيح: تنقلك الأسهم بين علامات التبويب، ومفتاحا Home وEnd إلى الأولى والأخيرة.",
+      "code": "<Tabs label=\"Settings\" items={[{ id: \"profile\", label: \"Profile\", content: <Profile /> }]} />",
+      "label": "مثال على علامات التبويب",
+      "items": [
+        {
+          "id": "overview",
+          "label": "نظرة عامة",
+          "text": "تتيح علامات التبويب التنقل بين أقسام مترابطة دون مغادرة الصفحة. لا يظهر إلا القسم النشط."
+        },
+        {
+          "id": "details",
+          "label": "التفاصيل",
+          "text": "يمكن أن يحتوي كل قسم على أي محتوى: نصوص أو نماذج أو جداول أو مكوّنات أخرى."
+        },
+        {
+          "id": "settings",
+          "label": "الإعدادات",
+          "text": "مرّر defaultTab لتحديد القسم الذي يُفتح أولًا."
+        }
+      ]
+    },
+    "accordion": {
+      "title": "القوائم القابلة للطي",
+      "description": "مبنية على العنصرين الأصليين \u2066details / summary\u2069، لذا تعمل دون JavaScript. تُبقي الخاصية exclusive عنصرًا واحدًا مفتوحًا.",
+      "code": "<Accordion items={[{ title: \"Question\", content: \"Answer\" }]} defaultOpen={0} />",
+      "items": [
+        {
+          "title": "ما هو SakuraKit؟",
+          "text": "نقطة انطلاق تضم هيكلنا وقواعدنا والأساسيات التي يحتاجها كل مشروع."
+        },
+        {
+          "title": "كيف أبدأ مشروعًا جديدًا؟",
+          "text": "انسخ المجلد، ونفّذ \u2066npm install\u2069، ثم عدّل \u2066src/lib/site.ts\u2069 ومتغيّرات الألوان."
+        },
+        {
+          "title": "هل يمكنني حذف الأمثلة؟",
+          "text": "نعم: يذكر ملف README ملفات كل مثال لتحذفها بأمان."
+        }
+      ]
+    },
+    "overlays": {
+      "title": "النوافذ والقوائم المنسدلة والتلميحات",
+      "description": "يستخدم Modal وConfirmDialog عنصر dialog الأصلي (يبقى التركيز داخله، ويُغلق بمفتاح Escape). وتُغلق القائمة المنسدلة عند النقر خارجها أو بمفتاح Escape.",
+      "code": "<Modal open={open} title=\"Details\" closeLabel=\"Close\" onClose={() => setOpen(false)}>…</Modal>",
+      "openModal": "فتح نافذة",
+      "modalTitle": "عنوان النافذة",
+      "modalText": "تركّز النوافذ الانتباه على مهمة واحدة. انقر خارجها أو اضغط Escape أو استخدم زر الإغلاق.",
+      "close": "إغلاق",
+      "save": "حفظ التغييرات",
+      "openConfirm": "حذف العنصر",
+      "confirmTitle": "هل تريد حذف هذا العنصر؟",
+      "confirmText": "لا يمكن التراجع عن هذا الإجراء.",
+      "confirm": "حذف",
+      "cancel": "إلغاء",
+      "confirmed": "تم حذف العنصر.",
+      "dropdown": "قائمة منسدلة",
+      "dropdownItems": [
+        {
+          "label": "الرئيسية",
+          "href": "/"
+        },
+        {
+          "label": "اتصل بنا",
+          "href": "/contact"
+        },
+        {
+          "label": "إعدادات ملفات الارتباط",
+          "href": "/cookies",
+          "divider": true
+        }
+      ],
+      "tooltipTrigger": "مرّر المؤشر هنا",
+      "tooltip": "تعرض التلميحات نصًا مساعدًا قصيرًا."
+    },
+    "navigation": {
+      "title": "التنقّل",
+      "description": "مسار التنقّل (مع JSON-LD لمحركات البحث)، ومؤشّر خطوات للعمليات متعددة المراحل، وترقيم صفحات يعرض الصفحات المجاورة للصفحة الحالية.",
+      "code": "<Pagination page={3} totalPages={10} href={(page) => `/articles?page=${page}`} label=\"Pages\" previousLabel=\"Previous\" nextLabel=\"Next\" />",
+      "breadcrumbLabel": "مسار التنقّل",
+      "breadcrumbs": [
+        "الرئيسية",
+        "المكتبة",
+        "البيانات"
+      ],
+      "stepsLabel": "مراحل التقدّم",
+      "steps": [
+        "السلة",
+        "البيانات",
+        "الدفع",
+        "تم"
+      ],
+      "paginationLabel": "الصفحات",
+      "previous": "السابق",
+      "next": "التالي"
+    },
+    "data": {
+      "title": "الجداول والتقدّم والصور الرمزية",
+      "description": "يستقبل DataTable أعمدة محددة الأنواع مع دالة لعرض كل خلية. لشريط Progress تسمية تقرؤها قارئات الشاشة، ويعرض Avatar الأحرف الأولى عند غياب الصورة.",
+      "code": "<DataTable columns={columns} rows={users} rowKey={(user) => user.id} striped />",
+      "caption": "أعضاء الفريق",
+      "columns": {
+        "name": "الاسم",
+        "role": "الدور",
+        "status": "الحالة",
+        "progress": "التقدّم"
+      },
+      "rows": [
+        {
+          "id": "1",
+          "name": "Emma Wilson",
+          "role": "التصميم",
+          "status": "active",
+          "progress": 82
+        },
+        {
+          "id": "2",
+          "name": "Lucas Moreau",
+          "role": "التطوير",
+          "status": "away",
+          "progress": 56
+        },
+        {
+          "id": "3",
+          "name": "Sarah Martin",
+          "role": "إدارة المنتج",
+          "status": "active",
+          "progress": 94
+        },
+        {
+          "id": "4",
+          "name": "Oliver Grant",
+          "role": "التطوير",
+          "status": "offline",
+          "progress": 23
+        }
+      ],
+      "statuses": {
+        "active": "نشط",
+        "away": "بعيد",
+        "offline": "غير متصل"
+      },
+      "progressLabel": "تقدّم الرفع"
+    },
+    "feedback": {
+      "title": "مؤشرات التحميل والحالات الفارغة",
+      "description": "استخدم Spinner للانتظار القصير، وEmptyState عندما لا يوجد ما يُعرض في القائمة.",
+      "code": "<EmptyState icon=\"inbox\" title=\"No messages yet\" action={<Button>New message</Button>} />",
+      "emptyTitle": "لا توجد رسائل بعد",
+      "emptyAction": "رسالة جديدة"
+    },
+    "icons": {
+      "title": "الأيقونات",
+      "description": "أيقونات SVG مضمّنة تأخذ لون النص. تنعكس الأيقونات ذات الاتجاه عند الكتابة من اليمين إلى اليسار. أضف أيقونات جديدة إلى الكائن paths في \u2066Icon.tsx\u2069.",
+      "code": "<Icon name=\"mail\" size={20} />\n<Icon name=\"alert\" label=\"Warning\" />"
+    }
+  },
+  "guides": {
+    "eyebrow": "الأدلة",
+    "title": "كيف يعمل",
+    "intro": "ما هو جاهز داخل المشروع، وأين تجده، وكيف تستخدمه في صفحاتك.",
+    "sections": {
+      "rendering": {
+        "title": "العرض وCache Components",
+        "description": "خاصية Cache Components مفعّلة: كل صفحة ثابتة افتراضيًا وتُجهّز مسبقًا لكل لغة. أما الأجزاء الديناميكية فتحددها بنفسك.",
+        "points": [
+          "قراءة \u2066cookies()\u2069 أو \u2066headers()\u2069 أو \u2066searchParams\u2069 أو استدعاء \u2066connection()\u2069 يجعل ذلك الجزء ديناميكيًا: ضعه داخل \u2066<Suspense>\u2069 لتبقى بقية الصفحة ثابتة.",
+          "تُرسل الأجزاء الثابتة فورًا، ثم تصل الأجزاء الديناميكية تباعًا (Partial Prerendering، وتظهر بالرمز ◐ في نتيجة البناء).",
+          "تجهّز generateStaticParams في ملف layout الخاص بـ \u2066[locale]\u2069 كل صفحة مسبقًا لكل لغة في LANGUAGES.",
+          "كتابة \u2066export const instant = false\u2069 في مسار ما تعطّل التنقّل الفوري عندما يجب أن تكون الصفحة محدّثة دائمًا."
+        ],
+        "files": [
+          "next.config.ts",
+          "src/app/[locale]/layout.tsx"
+        ],
+        "code": "const Page = () => (\n  <>\n    <StaticHero />\n    <Suspense fallback={<Spinner />}>\n      <UserGreeting />\n    </Suspense>\n  </>\n);\n\nconst UserGreeting = async () => {\n  const name = (await cookies()).get(\"name\")?.value;\n  return <p>Hello {name}</p>;\n};"
+      },
+      "api": {
+        "title": "طبقة API",
+        "description": "دالة fetch واحدة ومدخلان. لا يتصل المتصفح بالخادم الخلفي مباشرة، بل يستدعي مسارات \u2066/api\u2069 الخاصة بنا على النطاق نفسه.",
+        "points": [
+          "تضبط \u2066request()\u2069 ترويسات JSON، وتحوّل أي استجابة خارج نطاق 2xx إلى ApiError يحتوي على code وstatus وdetail.",
+          "تعمل \u2066serverApi()\u2069 على الخادم فقط: تضيف API_URL في بداية العنوان، وترسل Origin و\u2066X-Api-Key\u2069 ومعرّف الجلسة. لا يصل عنوان الخادم الخلفي ومفتاحه إلى المتصفح أبدًا.",
+          "تستدعي \u2066browserApi()\u2069 مسارات \u2066/api/*\u2069 من Client Components، وتضيف إليها \u2066useApi()\u2069 حالات data وerror وloading، وتلغي الطلب عند إزالة المكوّن.",
+          "ضع أشكال البيانات في \u2066types.ts\u2069، وملف خدمة واحدًا لكل مجال (\u2066articles.ts\u2069 و\u2066users.ts\u2069…)."
+        ],
+        "files": [
+          "src/lib/api/http.ts",
+          "src/lib/api/server.ts",
+          "src/lib/api/browser.ts",
+          "src/lib/api/useApi.ts",
+          "src/lib/api/types.ts"
+        ],
+        "code": "export const getArticle = (slug: string) =>\n  serverApi<Article>(`/articles/${slug}`);\n\nconst ArticlePage = async ({ params }: PageProps<\"/[locale]/articles/[slug]\">) => {\n  const article = await getArticle((await params).slug);\n  return <Heading level={1}>{article.title}</Heading>;\n};\n\nconst { data, error, loading } = useApi<Article[]>(\"/articles?mine=1\");"
+      },
+      "caching": {
+        "title": "التخزين المؤقت للبيانات",
+        "description": "خزّن البيانات المشتركة بين جميع الزوار باستخدام \u2066\"use cache\"\u2069. اختر مدتها بـ cacheLife، وسمّها بـ cacheTag، وحدّثها عند الحاجة.",
+        "points": [
+          "استخدم \u2066cacheLife(\"minutes\" | \"hours\" | \"days\" | \"max\")\u2069 أو \u2066{ stale, revalidate, expire }\u2069 بالثواني.",
+          "عند انتهاء المدة يُعاد إنشاء الصفحة في الخلفية، ويستمر الزوار في تلقي النسخة الثابتة السريعة.",
+          "استدعاء \u2066revalidateTag(\"articles\", \"max\")\u2069 من مسار API أو webhook يجعل البيانات قديمة، بينما يحدّثها \u2066updateTag(\"articles\")\u2069 داخل Server Action فورًا للمستخدم الذي أجرى التغيير.",
+          "لا تخزّن أبدًا بيانات شخصية (أي شيء يُقرأ من ملفات الارتباط أو الجلسة) باستخدام \u2066\"use cache\"\u2069، لأنها ستصبح مشتركة بين الزوار."
+        ],
+        "files": [
+          "src/lib/api/*.ts",
+          "src/components/organisms/Footer/Footer.tsx"
+        ],
+        "code": "import { cacheLife, cacheTag } from \"next/cache\";\n\nexport const getArticles = async () => {\n  \"use cache\";\n  cacheLife(\"hours\");\n  cacheTag(\"articles\");\n  return serverApi<Article[]>(\"/articles\");\n};\n\nexport const POST = async () => {\n  revalidateTag(\"articles\", \"max\");\n  return Response.json({ ok: true });\n};"
+      },
+      "routes": {
+        "title": "مسارات API",
+        "description": "تتيح ملفات \u2066src/app/api\u2069 نقاط وصول للمتصفح. مسار contact هو المرجع: التحقق من المصدر، ثم حد الطلبات، ثم التحقق من البيانات، ثم الخدمة.",
+        "points": [
+          "ترفض \u2066isSameOrigin(request)\u2069 الطلبات القادمة من مواقع أخرى (تعتمد على \u2066Sec-Fetch-Site\u2069، وإلا فتقارن Origin مع Host).",
+          "تحسب \u2066createRateLimiter({ limit, windowMs })\u2069 الطلبات لكل جلسة أو عنوان IP، وتعيد retryAfterS لترويسة \u2066Retry-After\u2069. العدّاد محفوظ في الذاكرة: استخدم Redis أو الخادم الخلفي عند تشغيل عدة نسخ.",
+          "تحقق من محتوى الطلب بمخطط zod نفسه المستخدم في النموذج: safeParse، ثم الرمز 400 عند الفشل.",
+          "أعِد الأخطاء بالشكل \u2066{ code }\u2069 ليربطها المتصفح برسائل مترجمة."
+        ],
+        "files": [
+          "src/app/api/contact/route.ts",
+          "src/lib/server/request.ts",
+          "src/lib/server/rateLimit.ts"
+        ],
+        "code": "const limiter = createRateLimiter({ limit: 5, windowMs: 10 * 60 * 1000 });\n\nexport const POST = async (request: Request) => {\n  if (!isSameOrigin(request)) return Response.json({ code: \"FORBIDDEN\" }, { status: 403 });\n  const { allowed } = limiter.hit((await getSessionId()) ?? \"anonymous\");\n  if (!allowed) return Response.json({ code: \"RATE_LIMITED\" }, { status: 429 });\n  const parsed = schema.safeParse(await request.json().catch(() => null));\n  if (!parsed.success) return Response.json({ code: \"VALIDATION\" }, { status: 400 });\n  return Response.json(await createThing(parsed.data));\n};"
+      },
+      "cookies": {
+        "title": "ملفات الارتباط والموافقة",
+        "description": "إعداد يراعي GDPR: ملفات الارتباط الضرورية دائمًا، وحفظ التفضيلات بعد «قبول الكل» فقط. الشريط وصفحة ملفات الارتباط جاهزان.",
+        "points": [
+          "يظهر CookieBanner حتى يختار الزائر، والانتقال إلى صفحة أخرى يُعد اختيارًا لـ«الضرورية فقط».",
+          "تعيد \u2066useConsent()\u2069 القيمة \u2066\"all\"\u2069 أو \u2066\"essential\"\u2069 أو null (لا اختيار بعد) أو undefined (أثناء العرض على الخادم).",
+          "قبل حفظ أي تفضيل (المظهر، اللغة، التخطيط…) تحقق من \u2066preferencesAllowed()\u2069. كما تمسح \u2066saveConsent(\"essential\")\u2069 ما حُفظ سابقًا.",
+          "يحذف proxy ملف الارتباط NEXT_LOCALE عندما لا يُسمح بحفظ التفضيلات.",
+          "أضف كل ملف ارتباط جديد إلى \u2066cookies.rows\u2069 في ملفات الرسائل: تعرض صفحة \u2066/cookies\u2069 هذا الجدول."
+        ],
+        "files": [
+          "src/lib/consent.ts",
+          "src/lib/useConsent.ts",
+          "src/components/organisms/CookieBanner",
+          "src/app/[locale]/cookies/page.tsx"
+        ],
+        "code": "const consent = useConsent();\n\nconst remember = (layout: string) => {\n  if (!preferencesAllowed()) return;\n  localStorage.setItem(\"layout\", layout);\n};\n\nif (consent === null) return <Note>Choose your cookie settings first.</Note>;"
+      },
+      "session": {
+        "title": "الجلسة المجهولة",
+        "description": "يحصل كل زائر على ملف ارتباط لجلسة مجهولة موقّعة بـ HMAC، ينشئه proxy ويجدّده. استخدمه لربط الطلبات بزائر دون حساب.",
+        "points": [
+          "ملف الارتباط \u2066<SITE_KEY>_sid\u2069: خصائصه httpOnly و\u2066SameSite=Lax\u2069، ومدته 24 ساعة، ويُجدَّد بعد ساعة. يكون Secure في بيئة الإنتاج ما لم تضبط \u2066COOKIE_SECURE=false\u2069.",
+          "تقرؤه \u2066getSessionId()\u2069 في Server Components ومسارات API (وتجعل الجزء ديناميكيًا).",
+          "تعيد \u2066getClientContext()\u2069 الكائن \u2066{ sessionId, ip }\u2069 لإرساله إلى الخادم الخلفي، ولا يُوثق بعنوان IP إلا عند ضبط \u2066TRUST_PROXY=true\u2069.",
+          "المتغيّر SESSION_SECRET مطلوب في بيئة الإنتاج، ومن دونه يرفض الموقع عرض الصفحات. تغييره ينهي كل الجلسات."
+        ],
+        "files": [
+          "src/proxy.ts",
+          "src/lib/server/session.ts",
+          "src/lib/server/request.ts"
+        ],
+        "code": "const client = await getClientContext();\nconst order = await serverApi<Order>(\"/orders\", { method: \"POST\", body }, client ?? undefined);"
+      },
+      "i18n": {
+        "title": "الترجمة والكتابة من اليمين إلى اليسار",
+        "description": "مكتبة next-intl مع وجود اللغة في كل رابط (\u2066/en\u2069 و\u2066/fr\u2069 و\u2066/ja\u2069…). أنواع مفاتيح الرسائل مأخوذة من \u2066en.json\u2069، لذا يصبح الخطأ الإملائي خطأً عند البناء.",
+        "points": [
+          "الترجمة مهمة الصفحات وorganisms: استخدم \u2066getTranslations()\u2069 على الخادم و\u2066useTranslations()\u2069 في المكوّنات. أما atoms وmolecules فتستقبل نصوصًا جاهزة فقط.",
+          "نصوص الواجهة في \u2066src/messages/<locale>.json\u2069، ومحتوى الصفحات الأطول في \u2066src/content/<locale>/<page>.json\u2069 ويُحمّل بـ \u2066getContent()\u2069.",
+          "لا تصل إلى Client Components إلا الأقسام المذكورة في NextIntlClientProvider (في \u2066layout.tsx\u2069).",
+          "استخدم Link وredirect وuseRouter من \u2066@/i18n/navigation\u2069 للحفاظ على اللغة. واستخدم الأصناف \u2066ms-\u2069 و\u2066me-\u2069 و\u2066start-\u2069 و\u2066end-\u2069 لينعكس التخطيط في العربية.",
+          "اختر اللغات عبر LANGUAGES في \u2066src/lib/site.ts\u2069: يعمل أي رمز لغة، والأولى هي الافتراضية، ومع لغة واحدة تختفي قائمة اللغات. والنص الذي لم يُترجم بعد يظهر بالإنجليزية.",
+          "يفشل الأمر \u2066npm run check:i18n\u2069 عندما ينقص مفتاح في إحدى اللغات."
+        ],
+        "files": [
+          "src/i18n/routing.ts",
+          "src/messages/*.json",
+          "src/content/*",
+          "src/lib/content.ts",
+          "scripts/check-i18n.mjs"
+        ],
+        "code": "const t = await getTranslations(\"contact\");\n<PageHeader title={t(\"title\")} subtitle={t(\"intro\")} />\n\nconst t = useTranslations(\"cart\");\nt(\"items\", { count: 3 });\n\n<Link href=\"/contact\">…</Link>"
+      },
+      "seo": {
+        "title": "تحسين محركات البحث (SEO)",
+        "description": "تحصل كل صفحة على روابط canonical وhreflang ووسوم Open Graph وTwitter من دالة واحدة. وتُنشأ خريطة الموقع وملف robots وصورة المشاركة تلقائيًا.",
+        "points": [
+          "أضف \u2066export const generateMetadata = () => pageMetadata({ path, title, description })\u2069 في كل صفحة.",
+          "أضف المسارات العامة إلى sitemapPaths والخاصة إلى privatePaths في \u2066src/lib/site.ts\u2069.",
+          "استخدم \u2066<JsonLd data={…} />\u2069 للبيانات المنظّمة، ويضيف Breadcrumbs تلقائيًا BreadcrumbList.",
+          "اضبط \u2066SEO_INDEXING=false\u2069 في بيئة الاختبار: يمنع \u2066robots.txt\u2069 كل شيء وتصبح كل الصفحات noindex.",
+          "كتابة \u2066robots: noIndex\u2069 في بيانات metadata تخفي صفحة واحدة (نتائج البحث، صفحات الحساب…)."
+        ],
+        "files": [
+          "src/lib/seo.ts",
+          "src/lib/siteUrl.ts",
+          "src/app/sitemap.ts",
+          "src/app/robots.ts",
+          "src/app/[locale]/opengraph-image.tsx"
+        ],
+        "code": "export const generateMetadata = async (): Promise<Metadata> => {\n  const t = await getTranslations(\"contact\");\n  return pageMetadata({ path: \"/contact\", title: t(\"title\"), description: t(\"intro\") });\n};"
+      },
+      "validation": {
+        "title": "النماذج والتحقق",
+        "description": "مكتبة react-hook-form للواجهة وzod للقواعد، والمخطط نفسه على الخادم. ContactForm هو المثال الكامل.",
+        "points": [
+          "ضع المخطط في \u2066src/lib/forms/<name>.ts\u2069. رسائل الخطأ مفاتيح ترجمة (\u2066\"tooShort\"\u2069 و\u2066\"email\"\u2069) وليست نصوصًا.",
+          "استخدم \u2066useForm({ resolver: zodResolver(schema) })\u2069 و\u2066register()\u2069 مع Input وSelect وTextarea، واعرض الأخطاء عبر FormField.",
+          "أرسل النموذج بـ \u2066browserApi()\u2069، واربط status أو code في ApiError بتنبيه Alert مترجم.",
+          "يعيد مسار API التحقق بـ safeParse: لا تثق بالمتصفح أبدًا."
+        ],
+        "files": [
+          "src/lib/forms/contact.ts",
+          "src/components/organisms/ContactForm",
+          "src/app/api/contact/route.ts"
+        ],
+        "code": "export const signupSchema = z.object({\n  email: z.email(\"email\"),\n  password: z.string().min(8, \"tooShort\"),\n});\n\nconst { register, handleSubmit, formState: { errors } } = useForm({\n  resolver: zodResolver(signupSchema),\n});"
+      },
+      "state": {
+        "title": "حالة المتصفح",
+        "description": "مكتبة Zustand للحالة المشتركة بين Client Components. تُستعاد البيانات المحفوظة بعد التحميل، فيتطابق دائمًا HTML القادم من الخادم مع أول عرض.",
+        "points": [
+          "أنشئ المخازن في \u2066src/lib/stores/\u2069 باستخدام \u2066persist()\u2069 و\u2066skipHydration: true\u2069.",
+          "سجّل كل مخزن محفوظ في StoreHydrator، الذي يستدعي \u2066persist.rehydrate()\u2069 مرة واحدة في المتصفح.",
+          "استخدم localStorage لما يجب الاحتفاظ به (السلة)، وsessionStorage لزيارة واحدة (عملية شراء جارية).",
+          "يجب أن تحترم التفضيلات الشخصية المحفوظة هناك موافقة الزائر (راجع «ملفات الارتباط والموافقة»)."
+        ],
+        "files": [
+          "src/lib/stores/preferences.ts",
+          "src/lib/StoreHydrator.tsx"
+        ],
+        "code": "export const useCartStore = create<CartState>()(\n  persist((set) => ({ items: [], add: (item) => set((s) => ({ items: [...s.items, item] })) }), {\n    name: `${SITE_KEY}-cart`,\n    skipHydration: true,\n  }),\n);\n\nconst count = useCartStore((state) => state.items.length);"
+      },
+      "security": {
+        "title": "الأمان",
+        "description": "إعدادات افتراضية مدروسة ليبدأ المشروع الجديد آمنًا.",
+        "points": [
+          "ترويسات أمان لكل المسارات في \u2066next.config.ts\u2069: \u2066nosniff\u2069 و\u2066frame-ancestors none\u2069 و\u2066HSTS\u2069 و\u2066Permissions-Policy\u2069 و\u2066Referrer-Policy\u2069.",
+          "اكتب \u2066import \"server-only\"\u2069 في الملفات التي تحتوي على أسرار: استيرادها من Client Component يُفشل البناء.",
+          "لا يصل إلى المتصفح إلا المتغيّرات \u2066NEXT_PUBLIC_*\u2069: لا تضع فيها أي سر.",
+          "تحقق من المصدر وحد للطلبات في كل مسار POST، وتحقق من كل البيانات بـ zod.",
+          "الخيار poweredByHeader معطّل، وتعمل صورة Docker بمستخدم غير root."
+        ],
+        "files": [
+          "next.config.ts",
+          "src/proxy.ts",
+          "src/lib/server/*"
+        ],
+        "code": "import \"server-only\";\n\nconst API_KEY = process.env.API_KEY;"
+      },
+      "deploy": {
+        "title": "البيئة والنشر",
+        "description": "تأتي الإعدادات من متغيّرات البيئة الموثّقة في \u2066.env.example\u2069. وتستخدم صورة Docker مخرجات standalone من Next.",
+        "points": [
+          "محليًا: انسخ \u2066.env.example\u2069 إلى \u2066.env.local\u2069. المطلوب في الإنتاج: SESSION_SECRET (وكذلك API_URL عند استخدام خادم خلفي).",
+          "متغيّرات وقت البناء (\u2066API_URL, APP_ORIGIN, SITE_URL, SEO_INDEXING\u2069…) هي وسائط بناء Docker، أما الأسرار فتوضع في \u2066.env.docker\u2069 عند التشغيل.",
+          "خلف proxy خاص بشركة، اضبط CA_BUNDLE ليثق \u2066npm ci\u2069 واستدعاءات API بشهادته.",
+          "يعيد \u2066GET /api/health\u2069 القيمة \u2066{ status: \"ok\" }\u2069 لموازنات الحمل وأدوات المراقبة.",
+          "يشغّل \u2066npm run check\u2069 فحص lint والأنواع والترجمات: نفّذه قبل كل push."
+        ],
+        "files": [
+          ".env.example",
+          "Dockerfile",
+          "docker-compose.yml",
+          "src/app/api/health/route.ts"
+        ],
+        "code": "cp .env.example .env.local\nnpm run check && npm run build\n\ndocker compose build && docker compose up -d\ncurl http://localhost:3000/api/health"
+      }
+    },
+    "theming": {
+      "title": "تخصيص المظهر",
+      "description": "كل الألوان والظلال واستدارة الزوايا تأتي من مجموعة واحدة من متغيّرات CSS في أعلى \u2066src/app/globals.css\u2069. لا تستخدم المكوّنات ألوانًا مباشرة، لذا يكفي تعديل هذه المجموعة لتغيير هوية المشروع دون لمس المكوّنات.",
+      "swatchesTitle": "متغيّرات الألوان",
+      "swatchesText": "تُرسم هذه العيّنات بالمتغيّرات الفعلية: بدّل الوضع الداكن من أعلى الصفحة لرؤية القيمتين.",
+      "tokens": {
+        "primary": "الأزرار والروابط وإطار التركيز والتبويب النشط والمفاتيح والتقدّم",
+        "primaryHover": "العناصر الأساسية والروابط الملوّنة عند مرور المؤشر",
+        "primarySoft": "لون خفيف خلف الأيقونات والعناصر المحددة (ممزوج من primary)",
+        "background": "خلفية الصفحة",
+        "surface": "البطاقات والحقول وأعلى الصفحة والنوافذ",
+        "heading": "العناوين والنصوص البارزة",
+        "foreground": "نص المتن",
+        "mutedForeground": "النصوص الثانوية والتلميحات والتواريخ",
+        "muted": "خلفيات خفيفة: رأس الجدول ومقاطع الشيفرة",
+        "border": "حدود البطاقات والأقسام",
+        "input": "حدود حقول النماذج",
+        "band": "الشريط الداكن: الواجهة الرئيسية وأسفل الصفحة",
+        "info": "تنبيهات المعلومات وشاراتها",
+        "success": "تنبيهات النجاح وشاراته والتأكيدات",
+        "warning": "تنبيهات التحذير وشاراته",
+        "danger": "الأخطاء وأزرار الحذف وتنبيهات الخطر"
+      },
+      "stepsTitle": "غيّر المظهر في 4 خطوات",
+      "steps": [
+        {
+          "title": "افتح ملف المتغيّرات",
+          "text": "افتح \u2066src/app/globals.css\u2069. تحتوي مجموعة \u2066:root\u2069 في أعلاه على كل المتغيّرات، واحد في كل سطر.",
+          "code": ":root {\n  color-scheme: light dark;\n  --sakura-background: light-dark(#fbf8fe, #0f0a18);\n  --sakura-primary: light-dark(#7c3aed, #c4a1ff);\n  …\n}"
+        },
+        {
+          "title": "حدّد ألوان علامتك",
+          "text": "كل متغيّر بالشكل \u2066light-dark(<light>, <dark>)\u2069: القيمة الفاتحة ثم الداكنة. غيّر القيمتين في السطر نفسه. ابدأ بـ \u2066--primary\u2069 و\u2066--primary-hover\u2069 و\u2066--primary-end\u2069 (نهاية التدرّج)، فهي تتحكم في معظم الواجهة.",
+          "code": "--sakura-primary: light-dark(#1d4ed8, #93c5fd);\n--primary-hover: light-dark(#1e40af, #bfdbfe);\n--primary-end: light-dark(#4338ca, #a5b4fc);"
+        },
+        {
+          "title": "اضبط الأسطح والنصوص والشريط",
+          "text": "عدّل \u2066--background\u2069 و\u2066--surface\u2069 و\u2066--heading\u2069 و\u2066--foreground\u2069 و\u2066--band\u2069 لتناسب علامتك. تُمزج الألوان الخفيفة (\u2066bg-primary-soft\u2069 و\u2066bg-danger-soft\u2069…) تلقائيًا من هذه القيم.",
+          "code": "--sakura-band: light-dark(#172554, #0b1229);\n--heading: light-dark(#1e1b4b, #ffffff);"
+        },
+        {
+          "title": "الشكل والخطوط",
+          "text": "يحدد \u2066--radius\u2069 استدارة زوايا كل عنصر \u2066rounded-sm\u2069. تُحمّل الخطوط بـ \u2066next/font\u2069 في \u2066src/app/[locale]/layout.tsx\u2069: غيّر الخطوط المستوردة وأبقِ المتغيّرات \u2066--font-latin\u2069 و\u2066--font-display\u2069 (للعناوين) و\u2066--font-arabic\u2069.",
+          "code": "--sakura-radius: 8px;\n\nconst latin = Inter({ variable: \"--font-latin\", subsets: [\"latin\"] });"
+        }
+      ],
+      "recipesTitle": "تغييرات شائعة",
+      "recipes": [
+        {
+          "title": "ألوان عادية دون تدرّج",
+          "text": "اضبط GRADIENTS على false في \u2066src/lib/site.ts\u2069 للموقع كله، أو ضع \u2066data-gradients=\"off\"\u2069 على عنصر حاوٍ ليصبح ذلك الجزء وحده دون تدرّج.",
+          "code": "export const GRADIENTS: boolean = false;\n\n<div data-gradients=\"off\">…</div>"
+        },
+        {
+          "title": "إضافة لون جديد",
+          "text": "عرّف المتغيّر في \u2066:root\u2069، ثم أتحه لـ Tailwind في \u2066@theme inline\u2069. ستحصل على \u2066bg-highlight\u2069 و\u2066text-highlight\u2069 و\u2066border-highlight\u2069…",
+          "code": ":root {\n  --highlight: light-dark(#f97316, #fb923c);\n}\n\n@theme inline {\n  --color-highlight: var(--highlight);\n}"
+        },
+        {
+          "title": "وضع واحد: فاتح أو داكن",
+          "text": "اضبط \u2066color-scheme\u2069 على قيمة واحدة في \u2066:root\u2069، واحذف ThemeToggle من Header.",
+          "code": ":root {\n  color-scheme: light;\n}"
+        },
+        {
+          "title": "تعديل خاص بالوضع الداكن",
+          "text": "تتبع البادئة \u2066dark:\u2069 إعداد النظام وزر التبديل معًا. إذا تكرر التعديل فالأفضل إنشاء متغيّر.",
+          "code": "<div className=\"border-border dark:border-primary\">…</div>"
+        },
+        {
+          "title": "الظلال",
+          "text": "يُبنى \u2066shadow-card\u2069 و\u2066shadow-lift\u2069 من \u2066--shadow-color\u2069 و\u2066--shadow-color-soft\u2069 و\u2066--shadow-color-strong\u2069، ولكل منها قيمة فاتحة وأخرى داكنة.",
+          "code": "--sakura-shadow-color: light-dark(rgb(17 24 39 / 0.22), rgb(0 0 0 / 0.6));"
+        }
+      ],
+      "rulesTitle": "القواعد",
+      "rules": [
+        "استخدم أصناف المتغيّرات فقط (\u2066bg-surface\u2069 و\u2066text-heading\u2069 و\u2066border-border\u2069 و\u2066bg-primary\u2069…)، ولا تستخدم في المكوّنات ألوان hex أو ألوان Tailwind مثل \u2066bg-blue-600\u2069.",
+        "أبقِ أسماء المتغيّرات كما هي لأن المكوّنات تعتمد عليها. غيّر القيم لا الأسماء.",
+        "تحقق من التباين بعد تغيير \u2066--primary\u2069: يجب أن يبقى \u2066--primary-foreground\u2069 مقروءًا عليه وعلى \u2066--primary-end\u2069 في الوضعين الفاتح والداكن.",
+        "يطبّق ThemeScript اختيار الزائر قبل أول عرض للصفحة، فلا يحدث وميض. ودون اختيار محفوظ يتبع الموقع إعداد النظام.",
+        "تستخدم الطباعة دائمًا القيم الفاتحة، ويصبح الشريط أبيض."
+      ],
+      "code": ":root {\n  --sakura-primary: light-dark(#1d4ed8, #93c5fd);\n  --sakura-primary-hover: light-dark(#1e40af, #bfdbfe);\n  --sakura-primary-end: light-dark(#4338ca, #a5b4fc);\n  --sakura-band: light-dark(#172554, #0b1229);\n  --sakura-radius: 8px;\n}"
+    }
+  }
+}

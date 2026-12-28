@@ -1,0 +1,598 @@
+{
+  "hero": {
+    "badge": "v1 · Next.js 16",
+    "title": "用 SakuraKit 更快地构建",
+    "text": "下面的所有组件都可以直接使用：从 sakuraui/next 导入，通过 props 传入文字，即可自动适配主题、深色模式和文字方向。",
+    "primaryCta": "浏览组件",
+    "secondaryCta": "试用联系表单",
+    "tertiaryCta": "工作原理"
+  },
+  "sidebar": {
+    "label": "本页内容",
+    "components": "组件",
+    "guides": "工作原理",
+    "copy": "用法",
+    "files": "文件"
+  },
+  "sections": {
+    "buttons": {
+      "title": "按钮",
+      "description": "四种样式和三种尺寸。页面跳转用 LinkButton，操作用 Button。loading 会显示加载图标并禁用按钮。",
+      "code": "<Button variant=\"primary\" size=\"md\" loading={isSaving}>Save</Button>\n<LinkButton href=\"/contact\" variant=\"secondary\">Contact</LinkButton>",
+      "labels": {
+        "primary": "主要",
+        "secondary": "次要",
+        "ghost": "透明",
+        "danger": "危险",
+        "small": "小",
+        "medium": "中",
+        "large": "大",
+        "loading": "保存中…",
+        "disabled": "已禁用",
+        "link": "链接按钮",
+        "icon": "带图标"
+      }
+    },
+    "badges": {
+      "title": "徽章与标签",
+      "description": "徽章用于标示状态。标签用于显示可移除的选项，例如筛选条件。",
+      "code": "<Badge tone=\"success\">Paid</Badge>\n<Tag onRemove={() => remove(id)} removeLabel=\"Remove\">React</Tag>",
+      "labels": {
+        "neutral": "中性",
+        "primary": "主要",
+        "info": "信息",
+        "success": "成功",
+        "warning": "警告",
+        "danger": "危险"
+      },
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind",
+        "Zustand",
+        "Zod"
+      ],
+      "remove": "移除",
+      "restore": "恢复标签"
+    },
+    "alerts": {
+      "title": "提示",
+      "description": "根据情境显示的反馈信息。屏幕阅读器会立即播报 danger，其他类型则不会打断用户。",
+      "code": "<Alert tone=\"warning\">Your session expires in 5 minutes.</Alert>\n<Note>Prices include taxes.</Note>",
+      "items": {
+        "info": "有新版本可用，请刷新页面进行更新。",
+        "success": "您的更改已保存。",
+        "warning": "您的会话将在 5 分钟后过期。",
+        "danger": "无法处理您的请求，请重试。"
+      },
+      "note": "Note 是更轻量的提示，适合放在表单或价格旁边作为说明。"
+    },
+    "typography": {
+      "title": "文字排版",
+      "description": "Heading 的大小由级别决定；当标题结构与外观不一致时，可用 size 覆盖。Text 用于控制大小和颜色。",
+      "code": "<Heading level={2}>Section</Heading>\n<Text size=\"sm\" tone=\"muted\">Supporting text</Text>",
+      "headings": [
+        "一级标题",
+        "二级标题",
+        "三级标题",
+        "四级标题"
+      ],
+      "lead": "导语：用较大的文字介绍页面或章节。",
+      "body": "正文是默认的段落样式，适合长篇阅读，并会为阿拉伯语调整行高。",
+      "muted": "弱化文字，用于日期、提示和次要信息。",
+      "danger": "危险文字，用于页面内的错误提示。",
+      "success": "成功文字，用于页面内的确认信息。"
+    },
+    "forms": {
+      "title": "表单",
+      "description": "FormField 会添加标签、必填标记以及提示或错误信息，并与输入框关联，方便无障碍访问。",
+      "code": "<FormField label=\"E-mail\" htmlFor=\"email\" required error={error}>\n  <Input id=\"email\" type=\"email\" invalid={Boolean(error)} />\n</FormField>",
+      "labels": {
+        "name": "姓名",
+        "email": "电子邮箱",
+        "country": "国家",
+        "message": "留言",
+        "plan": "套餐",
+        "planBasic": "基础版",
+        "planPro": "专业版",
+        "planTeam": "团队版",
+        "terms": "我同意相关条款",
+        "notifications": "邮件通知",
+        "disabled": "已禁用的字段",
+        "submit": "提交"
+      },
+      "placeholders": {
+        "name": "Jane Doe",
+        "email": "name@example.com",
+        "message": "写点什么…",
+        "disabled": "不可编辑"
+      },
+      "hint": "我们绝不会分享您的邮箱。",
+      "error": "请输入有效的电子邮箱地址。",
+      "countries": [
+        "突尼斯",
+        "法国",
+        "摩洛哥",
+        "阿尔及利亚",
+        "加拿大"
+      ]
+    },
+    "cards": {
+      "title": "卡片",
+      "description": "Card 是基础容器，可与任何组件组合；使用 as=\"article\" 或 as=\"li\" 获得正确的语义。",
+      "code": "<Card as=\"article\" className=\"flex flex-col gap-3\">…</Card>",
+      "items": [
+        {
+          "icon": "globe",
+          "badge": "语言",
+          "title": "多语言",
+          "text": "网址中包含语言，支持从右到左的文字，翻译键带有类型检查。"
+        },
+        {
+          "icon": "moon",
+          "badge": "主题",
+          "title": "浅色与深色",
+          "text": "使用 CSS 变量，跟随系统设置，加载时不闪烁。"
+        },
+        {
+          "icon": "lock",
+          "badge": "安全",
+          "title": "默认安全",
+          "text": "安全响应头、签名会话、来源检查。"
+        }
+      ],
+      "action": "了解更多"
+    },
+    "tabs": {
+      "title": "选项卡",
+      "description": "支持键盘操作：方向键切换选项卡，Home 和 End 跳到第一个和最后一个。",
+      "code": "<Tabs label=\"Settings\" items={[{ id: \"profile\", label: \"Profile\", content: <Profile /> }]} />",
+      "label": "选项卡示例",
+      "items": [
+        {
+          "id": "overview",
+          "label": "概览",
+          "text": "选项卡可在不离开页面的情况下切换相关内容，只显示当前面板。"
+        },
+        {
+          "id": "details",
+          "label": "详情",
+          "text": "每个面板可以放任何内容：文字、表单、表格或其他组件。"
+        },
+        {
+          "id": "settings",
+          "label": "设置",
+          "text": "传入 defaultTab 可指定首先打开的选项卡。"
+        }
+      ]
+    },
+    "accordion": {
+      "title": "折叠面板",
+      "description": "基于浏览器原生的 details / summary，无需 JavaScript 即可使用。exclusive 会让面板一次只展开一项。",
+      "code": "<Accordion items={[{ title: \"Question\", content: \"Answer\" }]} defaultOpen={0} />",
+      "items": [
+        {
+          "title": "什么是 SakuraKit？",
+          "text": "一个项目起点，包含我们的结构、规范以及每个项目都需要的基础功能。"
+        },
+        {
+          "title": "如何开始一个新项目？",
+          "text": "复制文件夹，运行 npm install，然后编辑 src/lib/site.ts 和颜色变量。"
+        },
+        {
+          "title": "可以删除示例吗？",
+          "text": "可以：README 列出了每个示例的文件，您可以放心删除。"
+        }
+      ]
+    },
+    "overlays": {
+      "title": "弹窗、下拉菜单与提示框",
+      "description": "Modal 和 ConfirmDialog 使用原生 dialog 元素（焦点保持在弹窗内，按 Escape 关闭）。点击外部或按 Escape 可关闭 Dropdown。",
+      "code": "<Modal open={open} title=\"Details\" closeLabel=\"Close\" onClose={() => setOpen(false)}>…</Modal>",
+      "openModal": "打开弹窗",
+      "modalTitle": "弹窗标题",
+      "modalText": "弹窗让用户专注于一项任务。点击外部、按 Escape 或使用关闭按钮即可关闭。",
+      "close": "关闭",
+      "save": "保存更改",
+      "openConfirm": "删除项目",
+      "confirmTitle": "要删除此项目吗？",
+      "confirmText": "此操作无法撤销。",
+      "confirm": "删除",
+      "cancel": "取消",
+      "confirmed": "项目已删除。",
+      "dropdown": "下拉菜单",
+      "dropdownItems": [
+        {
+          "label": "首页",
+          "href": "/"
+        },
+        {
+          "label": "联系我们",
+          "href": "/contact"
+        },
+        {
+          "label": "Cookie 设置",
+          "href": "/cookies",
+          "divider": true
+        }
+      ],
+      "tooltipTrigger": "将鼠标移到这里",
+      "tooltip": "提示框用于显示简短的说明文字。"
+    },
+    "navigation": {
+      "title": "导航",
+      "description": "面包屑导航（带有用于 SEO 的 JSON-LD）、多步骤流程的步骤指示器，以及显示当前页附近页码的分页。",
+      "code": "<Pagination page={3} totalPages={10} href={(page) => `/articles?page=${page}`} label=\"Pages\" previousLabel=\"Previous\" nextLabel=\"Next\" />",
+      "breadcrumbLabel": "面包屑导航",
+      "breadcrumbs": [
+        "首页",
+        "资料库",
+        "数据"
+      ],
+      "stepsLabel": "进度",
+      "steps": [
+        "购物车",
+        "填写信息",
+        "付款",
+        "完成"
+      ],
+      "paginationLabel": "页码",
+      "previous": "上一页",
+      "next": "下一页"
+    },
+    "data": {
+      "title": "表格、进度与头像",
+      "description": "DataTable 接收带类型的列和单元格渲染函数。Progress 带有无障碍标签；Avatar 在没有图片时显示姓名首字母。",
+      "code": "<DataTable columns={columns} rows={users} rowKey={(user) => user.id} striped />",
+      "caption": "团队成员",
+      "columns": {
+        "name": "姓名",
+        "role": "角色",
+        "status": "状态",
+        "progress": "进度"
+      },
+      "rows": [
+        {
+          "id": "1",
+          "name": "Emma Wilson",
+          "role": "设计师",
+          "status": "active",
+          "progress": 82
+        },
+        {
+          "id": "2",
+          "name": "Lucas Moreau",
+          "role": "开发者",
+          "status": "away",
+          "progress": 56
+        },
+        {
+          "id": "3",
+          "name": "Sarah Martin",
+          "role": "产品负责人",
+          "status": "active",
+          "progress": 94
+        },
+        {
+          "id": "4",
+          "name": "Oliver Grant",
+          "role": "开发者",
+          "status": "offline",
+          "progress": 23
+        }
+      ],
+      "statuses": {
+        "active": "在线",
+        "away": "离开",
+        "offline": "离线"
+      },
+      "progressLabel": "上传进度"
+    },
+    "feedback": {
+      "title": "加载与空状态",
+      "description": "短暂等待用 Spinner，列表没有内容时用 EmptyState。",
+      "code": "<EmptyState icon=\"inbox\" title=\"No messages yet\" action={<Button>New message</Button>} />",
+      "emptyTitle": "暂无消息",
+      "emptyAction": "新消息"
+    },
+    "icons": {
+      "title": "图标",
+      "description": "内联 SVG 图标，跟随文字颜色。带方向的图标在从右到左的布局中会翻转。新图标请添加到 Icon.tsx 的 paths 中。",
+      "code": "<Icon name=\"mail\" size={20} />\n<Icon name=\"alert\" label=\"Warning\" />"
+    }
+  },
+  "guides": {
+    "eyebrow": "指南",
+    "title": "工作原理",
+    "intro": "已经内置了哪些功能、它们在哪里，以及如何在您的页面中使用。",
+    "sections": {
+      "rendering": {
+        "title": "渲染与 Cache Components",
+        "description": "Cache Components 已启用：每个页面默认都是静态的，并为每种语言预先生成。动态部分需要明确声明。",
+        "points": [
+          "读取 cookies()、headers()、searchParams 或调用 connection() 会让该部分变为动态：用 <Suspense> 包裹它，页面其余部分即可保持静态。",
+          "静态部分立即发送，动态部分随后陆续到达（Partial Prerendering，在构建结果中显示为 ◐）。",
+          "[locale] 布局中的 generateStaticParams 会为 LANGUAGES 中的每种语言预先生成所有页面。",
+          "当页面必须始终保持最新时，在路由中写入 export const instant = false 可关闭即时导航。"
+        ],
+        "files": [
+          "next.config.ts",
+          "src/app/[locale]/layout.tsx"
+        ],
+        "code": "const Page = () => (\n  <>\n    <StaticHero />\n    <Suspense fallback={<Spinner />}>\n      <UserGreeting />\n    </Suspense>\n  </>\n);\n\nconst UserGreeting = async () => {\n  const name = (await cookies()).get(\"name\")?.value;\n  return <p>Hello {name}</p>;\n};"
+      },
+      "api": {
+        "title": "API 层",
+        "description": "一个 fetch 封装，两个入口。浏览器从不直接访问后端，而是调用同一域名下的 /api 路由。",
+        "points": [
+          "request() 设置 JSON 请求头，并把所有非 2xx 响应转换为带有 code、status 和 detail 的 ApiError。",
+          "serverApi() 仅在服务器上运行：它会加上 API_URL 前缀，并添加 Origin、X-Api-Key 和会话 ID。后端地址和密钥绝不会到达浏览器。",
+          "browserApi() 供 Client Components 调用 /api/*；useApi() 在此基础上提供 data / error / loading，并在组件卸载时中止请求。",
+          "数据类型放在 types.ts 中，每个业务领域一个服务文件（articles.ts、users.ts…）。"
+        ],
+        "files": [
+          "src/lib/api/http.ts",
+          "src/lib/api/server.ts",
+          "src/lib/api/browser.ts",
+          "src/lib/api/useApi.ts",
+          "src/lib/api/types.ts"
+        ],
+        "code": "export const getArticle = (slug: string) =>\n  serverApi<Article>(`/articles/${slug}`);\n\nconst ArticlePage = async ({ params }: PageProps<\"/[locale]/articles/[slug]\">) => {\n  const article = await getArticle((await params).slug);\n  return <Heading level={1}>{article.title}</Heading>;\n};\n\nconst { data, error, loading } = useApi<Article[]>(\"/articles?mine=1\");"
+      },
+      "caching": {
+        "title": "数据缓存",
+        "description": "用 \"use cache\" 缓存所有人共用的数据。用 cacheLife 选择有效期，用 cacheTag 添加标签，并按需刷新。",
+        "points": [
+          "cacheLife(\"minutes\" | \"hours\" | \"days\" | \"max\")，或以秒为单位的 { stale, revalidate, expire }。",
+          "缓存过期后，页面会在后台重新生成，访客仍会看到快速的静态版本。",
+          "在 API 路由或 webhook 中调用 revalidateTag(\"articles\", \"max\") 会将数据标记为过期；在 Server Action 中调用 updateTag(\"articles\") 则会为做出更改的用户立即刷新。",
+          "切勿用 \"use cache\" 缓存个人数据（从 Cookie 或会话中读取的任何内容），否则会在访客之间共享。"
+        ],
+        "files": [
+          "src/lib/api/*.ts",
+          "src/components/organisms/Footer/Footer.tsx"
+        ],
+        "code": "import { cacheLife, cacheTag } from \"next/cache\";\n\nexport const getArticles = async () => {\n  \"use cache\";\n  cacheLife(\"hours\");\n  cacheTag(\"articles\");\n  return serverApi<Article[]>(\"/articles\");\n};\n\nexport const POST = async () => {\n  revalidateTag(\"articles\", \"max\");\n  return Response.json({ ok: true });\n};"
+      },
+      "routes": {
+        "title": "API 路由",
+        "description": "src/app/api 中的文件为浏览器提供接口。contact 路由是参考示例：依次进行来源检查、频率限制、数据验证，最后调用服务。",
+        "points": [
+          "isSameOrigin(request) 会拒绝来自其他网站的调用（使用 Sec-Fetch-Site，否则比较 Origin 与 Host）。",
+          "createRateLimiter({ limit, windowMs }) 按会话或 IP 计数，并返回用于 Retry-After 响应头的 retryAfterS。计数保存在内存中：运行多个实例时请使用 Redis 或后端。",
+          "用与表单相同的 zod 模式验证请求内容：使用 safeParse，失败时返回 400。",
+          "以 { code } 形式返回错误，方便客户端对应到翻译好的消息。"
+        ],
+        "files": [
+          "src/app/api/contact/route.ts",
+          "src/lib/server/request.ts",
+          "src/lib/server/rateLimit.ts"
+        ],
+        "code": "const limiter = createRateLimiter({ limit: 5, windowMs: 10 * 60 * 1000 });\n\nexport const POST = async (request: Request) => {\n  if (!isSameOrigin(request)) return Response.json({ code: \"FORBIDDEN\" }, { status: 403 });\n  const { allowed } = limiter.hit((await getSessionId()) ?? \"anonymous\");\n  if (!allowed) return Response.json({ code: \"RATE_LIMITED\" }, { status: 429 });\n  const parsed = schema.safeParse(await request.json().catch(() => null));\n  if (!parsed.success) return Response.json({ code: \"VALIDATION\" }, { status: 400 });\n  return Response.json(await createThing(parsed.data));\n};"
+      },
+      "cookies": {
+        "title": "Cookie 与同意",
+        "description": "兼顾 GDPR 的设置：必需 Cookie 始终启用，仅在“全部接受”之后才保存偏好。横幅和 Cookie 页面均已就绪。",
+        "points": [
+          "CookieBanner 会一直显示，直到用户做出选择；离开当前页面视为“仅限必需”。",
+          "useConsent() 返回 \"all\"、\"essential\"、null（尚未选择）或 undefined（服务器渲染时）。",
+          "保存偏好（主题、语言、布局…）之前，请检查 preferencesAllowed()。saveConsent(\"essential\") 还会清除已保存的内容。",
+          "不允许保存偏好时，proxy 会删除 NEXT_LOCALE Cookie。",
+          "请把新增的每个 Cookie 列入消息文件的 cookies.rows：/cookies 页面会显示该表格。"
+        ],
+        "files": [
+          "src/lib/consent.ts",
+          "src/lib/useConsent.ts",
+          "src/components/organisms/CookieBanner",
+          "src/app/[locale]/cookies/page.tsx"
+        ],
+        "code": "const consent = useConsent();\n\nconst remember = (layout: string) => {\n  if (!preferencesAllowed()) return;\n  localStorage.setItem(\"layout\", layout);\n};\n\nif (consent === null) return <Note>Choose your cookie settings first.</Note>;"
+      },
+      "session": {
+        "title": "匿名会话",
+        "description": "每位访客都会获得一个经 HMAC 签名的匿名会话 Cookie，由 proxy 设置和更新。可用它将请求与没有账户的访客关联起来。",
+        "points": [
+          "Cookie <SITE_KEY>_sid：httpOnly、SameSite=Lax、有效期 24 小时、1 小时后更新。生产环境中为 Secure，除非设置 COOKIE_SECURE=false。",
+          "getSessionId() 可在 Server Components 和 API 路由中读取它（会使代码变为动态）。",
+          "getClientContext() 返回要转发给后端的 { sessionId, ip }；仅当 TRUST_PROXY=true 时才信任该 IP。",
+          "生产环境必须设置 SESSION_SECRET，否则网站会拒绝提供页面。更改它会结束所有会话。"
+        ],
+        "files": [
+          "src/proxy.ts",
+          "src/lib/server/session.ts",
+          "src/lib/server/request.ts"
+        ],
+        "code": "const client = await getClientContext();\nconst order = await serverApi<Order>(\"/orders\", { method: \"POST\", body }, client ?? undefined);"
+      },
+      "i18n": {
+        "title": "翻译与从右到左布局",
+        "description": "使用 next-intl，每个网址都包含语言（/en、/fr、/ja…）。消息键的类型来自 en.json，因此拼写错误会导致构建报错。",
+        "points": [
+          "由页面和 organisms 负责翻译：服务器上用 getTranslations()，组件中用 useTranslations()。atoms 和 molecules 只接收文字。",
+          "界面文字位于 src/messages/<locale>.json；较长的页面内容位于 src/content/<locale>/<page>.json，通过 getContent() 加载。",
+          "Client Components 只能获得 NextIntlClientProvider（layout.tsx）中列出的分组。",
+          "使用 @/i18n/navigation 中的 Link、redirect 和 useRouter 来保持语言。使用 ms-/me-/start-/end- 类，让布局在阿拉伯语中自动翻转。",
+          "在 src/lib/site.ts 中用 LANGUAGES 选择语言：任何语言代码都可用，第一个为默认语言，只有一种语言时会隐藏切换菜单。尚未翻译的文字会以英文显示。",
+          "某种语言缺少键时，npm run check:i18n 会失败。"
+        ],
+        "files": [
+          "src/i18n/routing.ts",
+          "src/messages/*.json",
+          "src/content/*",
+          "src/lib/content.ts",
+          "scripts/check-i18n.mjs"
+        ],
+        "code": "const t = await getTranslations(\"contact\");\n<PageHeader title={t(\"title\")} subtitle={t(\"intro\")} />\n\nconst t = useTranslations(\"cart\");\nt(\"items\", { count: 3 });\n\n<Link href=\"/contact\">…</Link>"
+      },
+      "seo": {
+        "title": "搜索引擎优化（SEO）",
+        "description": "每个页面都通过一个函数获得 canonical 和 hreflang 链接，以及 Open Graph 和 Twitter 标签。站点地图、robots 和分享图片会自动生成。",
+        "points": [
+          "在每个页面中写入 export const generateMetadata = () => pageMetadata({ path, title, description })。",
+          "在 src/lib/site.ts 中，把公开路径加入 sitemapPaths，把私有路径加入 privatePaths。",
+          "结构化数据使用 <JsonLd data={…} />；Breadcrumbs 已自动添加 BreadcrumbList。",
+          "在测试环境中设置 SEO_INDEXING=false：robots.txt 会阻止所有抓取，每个页面都是 noindex。",
+          "在页面的 metadata 中设置 robots: noIndex 可隐藏单个页面（搜索结果、账户页面…）。"
+        ],
+        "files": [
+          "src/lib/seo.ts",
+          "src/lib/siteUrl.ts",
+          "src/app/sitemap.ts",
+          "src/app/robots.ts",
+          "src/app/[locale]/opengraph-image.tsx"
+        ],
+        "code": "export const generateMetadata = async (): Promise<Metadata> => {\n  const t = await getTranslations(\"contact\");\n  return pageMetadata({ path: \"/contact\", title: t(\"title\"), description: t(\"intro\") });\n};"
+      },
+      "validation": {
+        "title": "表单与验证",
+        "description": "界面用 react-hook-form，规则用 zod，服务器使用同一个模式。ContactForm 是完整示例。",
+        "points": [
+          "模式放在 src/lib/forms/<name>.ts 中；错误信息是翻译键（\"tooShort\"、\"email\"），而不是文字。",
+          "使用 useForm({ resolver: zodResolver(schema) })，并在 Input / Select / Textarea 上使用 register()；通过 FormField 显示错误。",
+          "用 browserApi() 提交；把 ApiError 的 status 或 code 对应到翻译好的 Alert。",
+          "API 路由会用 safeParse 再次验证：永远不要信任浏览器。"
+        ],
+        "files": [
+          "src/lib/forms/contact.ts",
+          "src/components/organisms/ContactForm",
+          "src/app/api/contact/route.ts"
+        ],
+        "code": "export const signupSchema = z.object({\n  email: z.email(\"email\"),\n  password: z.string().min(8, \"tooShort\"),\n});\n\nconst { register, handleSubmit, formState: { errors } } = useForm({\n  resolver: zodResolver(signupSchema),\n});"
+      },
+      "state": {
+        "title": "客户端状态",
+        "description": "使用 Zustand 管理 Client Components 之间共享的状态。持久化的 store 会在挂载后恢复，因此服务器 HTML 与首次渲染始终一致。",
+        "points": [
+          "在 src/lib/stores/ 中创建 store，并使用 persist() 和 skipHydration: true。",
+          "在 StoreHydrator 中注册每个持久化的 store，它会在客户端调用一次 persist.rehydrate()。",
+          "需要保留的内容（购物车）用 localStorage，仅限一次访问的内容（进行中的结账）用 sessionStorage。",
+          "保存在其中的个人偏好必须遵守用户的同意选择（参见“Cookie 与同意”）。"
+        ],
+        "files": [
+          "src/lib/stores/preferences.ts",
+          "src/lib/StoreHydrator.tsx"
+        ],
+        "code": "export const useCartStore = create<CartState>()(\n  persist((set) => ({ items: [], add: (item) => set((s) => ({ items: [...s.items, item] })) }), {\n    name: `${SITE_KEY}-cart`,\n    skipHydration: true,\n  }),\n);\n\nconst count = useCartStore((state) => state.items.length);"
+      },
+      "security": {
+        "title": "安全",
+        "description": "合理的默认设置，让新项目从一开始就安全。",
+        "points": [
+          "next.config.ts 为所有路由设置安全响应头：nosniff、frame-ancestors none、HSTS、Permissions-Policy、Referrer-Policy。",
+          "在包含机密的文件中写入 import \"server-only\"：如果从 Client Component 导入它们，构建会失败。",
+          "只有 NEXT_PUBLIC_* 变量会到达浏览器：切勿在其中放置机密。",
+          "每个 POST 路由都要进行来源检查和频率限制；所有内容都用 zod 验证。",
+          "poweredByHeader 已关闭；Docker 镜像以非 root 用户运行。"
+        ],
+        "files": [
+          "next.config.ts",
+          "src/proxy.ts",
+          "src/lib/server/*"
+        ],
+        "code": "import \"server-only\";\n\nconst API_KEY = process.env.API_KEY;"
+      },
+      "deploy": {
+        "title": "环境与部署",
+        "description": "设置来自环境变量，说明见 .env.example。Docker 镜像使用 Next 的 standalone 输出。",
+        "points": [
+          "本地：将 .env.example 复制为 .env.local。生产环境必须设置 SESSION_SECRET（调用后端时还需要 API_URL）。",
+          "构建时变量（API_URL、APP_ORIGIN、SITE_URL、SEO_INDEXING…）是 Docker 构建参数；机密则在运行时放入 .env.docker。",
+          "如果使用公司 proxy，请设置 CA_BUNDLE，让 npm ci 和 API 调用信任其证书。",
+          "GET /api/health 返回 { status: \"ok\" }，供负载均衡器和可用性监控使用。",
+          "npm run check 会运行 lint、类型检查和翻译检查：每次 push 之前都请运行。"
+        ],
+        "files": [
+          ".env.example",
+          "Dockerfile",
+          "docker-compose.yml",
+          "src/app/api/health/route.ts"
+        ],
+        "code": "cp .env.example .env.local\nnpm run check && npm run build\n\ndocker compose build && docker compose up -d\ncurl http://localhost:3000/api/health"
+      }
+    },
+    "theming": {
+      "title": "主题定制",
+      "description": "网站的所有颜色、阴影和圆角都来自 src/app/globals.css 顶部的一组 CSS 变量。组件从不直接使用颜色值，因此更换品牌风格只需编辑这一组变量，无需改动组件。",
+      "swatchesTitle": "颜色变量",
+      "swatchesText": "这些色块使用实际的变量绘制：在页面顶部切换深色模式即可查看两种值。",
+      "tokens": {
+        "primary": "按钮、链接、焦点框、当前选项卡、开关、进度",
+        "primaryHover": "主要元素和彩色链接的悬停状态",
+        "primarySoft": "图标和选中项背后的浅色（由 primary 混合而成）",
+        "background": "页面背景",
+        "surface": "卡片、输入框、页头、对话框",
+        "heading": "标题和强调文字",
+        "foreground": "正文",
+        "mutedForeground": "次要文字、提示、日期",
+        "muted": "浅色填充：表头、代码块",
+        "border": "卡片和区块的边框",
+        "input": "表单字段的边框",
+        "band": "深色区域：首页横幅和页脚",
+        "info": "信息提示和徽章",
+        "success": "成功提示、徽章和确认信息",
+        "warning": "警告提示和徽章",
+        "danger": "错误、删除按钮、危险提示"
+      },
+      "stepsTitle": "四步更换主题",
+      "steps": [
+        {
+          "title": "打开变量文件",
+          "text": "打开 src/app/globals.css。顶部的 :root 包含所有变量，每行一个。",
+          "code": ":root {\n  color-scheme: light dark;\n  --sakura-background: light-dark(#fbf8fe, #0f0a18);\n  --sakura-primary: light-dark(#7c3aed, #c4a1ff);\n  …\n}"
+        },
+        {
+          "title": "设置品牌颜色",
+          "text": "每个变量的格式为 light-dark(<浅色值>, <深色值>)。请在同一行修改两个值。先从 --sakura-primary、--sakura-primary-hover 和 --sakura-primary-end（渐变的终点）开始：它们决定了界面的大部分外观。",
+          "code": "--sakura-primary: light-dark(#1d4ed8, #93c5fd);\n--primary-hover: light-dark(#1e40af, #bfdbfe);\n--primary-end: light-dark(#4338ca, #a5b4fc);"
+        },
+        {
+          "title": "调整背景、文字和深色区域",
+          "text": "调整 --sakura-background、--sakura-surface、--sakura-heading、--sakura-foreground 和 --sakura-band 以匹配品牌。浅色色调（bg-primary-soft、bg-danger-soft…）会根据这些值自动生成。",
+          "code": "--sakura-band: light-dark(#172554, #0b1229);\n--heading: light-dark(#1e1b4b, #ffffff);"
+        },
+        {
+          "title": "形状与字体",
+          "text": "--sakura-radius 决定所有 rounded-sm 元素的圆角。字体在 src/app/[locale]/layout.tsx 中通过 next/font 加载：替换导入的字体，并保留 --font-latin / --font-display（标题）/ --font-arabic 变量。",
+          "code": "--sakura-radius: 8px;\n\nconst latin = Inter({ variable: \"--font-latin\", subsets: [\"latin\"] });"
+        }
+      ],
+      "recipesTitle": "常见修改",
+      "recipes": [
+        {
+          "title": "纯色，不用渐变",
+          "text": "在 src/lib/site.ts 中将 GRADIENTS 设为 false 可应用于整个网站；或在外层元素上添加 data-gradients=\"off\"，只让该部分使用纯色。",
+          "code": "export const GRADIENTS: boolean = false;\n\n<div data-gradients=\"off\">…</div>"
+        },
+        {
+          "title": "添加新颜色",
+          "text": "在 :root 中声明变量，然后在 @theme inline 中提供给 Tailwind。即可使用 bg-highlight、text-highlight、border-highlight…",
+          "code": ":root {\n  --highlight: light-dark(#f97316, #fb923c);\n}\n\n@theme inline {\n  --color-highlight: var(--highlight);\n}"
+        },
+        {
+          "title": "仅浅色或仅深色",
+          "text": "在 :root 中将 color-scheme 设为单一值，并从 Header 中移除 ThemeToggle。",
+          "code": ":root {\n  color-scheme: light;\n}"
+        },
+        {
+          "title": "仅针对深色模式的微调",
+          "text": "dark: 变体同时跟随系统设置和切换按钮。如果同样的微调多次出现，建议使用变量。",
+          "code": "<div className=\"border-border dark:border-primary\">…</div>"
+        },
+        {
+          "title": "阴影",
+          "text": "shadow-card 和 shadow-lift 由 --sakura-shadow-color、--sakura-shadow-color-soft 和 --sakura-shadow-color-strong 构成，每个变量都有浅色和深色两个值。",
+          "code": "--sakura-shadow-color: light-dark(rgb(17 24 39 / 0.22), rgb(0 0 0 / 0.6));"
+        }
+      ],
+      "rulesTitle": "规则",
+      "rules": [
+        "只使用变量对应的类（bg-surface、text-heading、border-border、bg-primary…），不要在组件中使用 hex 颜色或 bg-blue-600 之类的 Tailwind 类。",
+        "保留变量名称：组件依赖它们。只改值，不改名称。",
+        "更改 --sakura-primary 后请检查对比度：无论浅色还是深色，--sakura-primary-foreground 在它和 --sakura-primary-end 上都必须清晰可读。",
+        "ThemeScript 会在首次绘制之前应用访客的选择，因此不会闪烁。没有保存选择时，网站跟随系统设置。",
+        "打印时始终使用浅色值，深色区域会变为白色。"
+      ],
+      "code": ":root {\n  --sakura-primary: light-dark(#1d4ed8, #93c5fd);\n  --sakura-primary-hover: light-dark(#1e40af, #bfdbfe);\n  --sakura-primary-end: light-dark(#4338ca, #a5b4fc);\n  --sakura-band: light-dark(#172554, #0b1229);\n  --sakura-radius: 8px;\n}"
+    }
+  }
+}

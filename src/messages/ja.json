@@ -1,0 +1,121 @@
+{
+  "metadata": {
+    "title": "SakuraKit",
+    "description": "すぐに使える Next.js の土台：多言語対応、テーマ、SEO、フォーム、API。"
+  },
+  "common": {
+    "breadcrumbs": "パンくずリスト",
+    "skipToContent": "本文へスキップ",
+    "close": "閉じる",
+    "cancel": "キャンセル",
+    "confirm": "確認",
+    "loading": "読み込み中…"
+  },
+  "header": {
+    "menu": "メインメニュー",
+    "nav": {
+      "home": "ホーム",
+      "contact": "お問い合わせ"
+    },
+    "switchLanguage": "言語を変更",
+    "theme": "テーマを切り替え"
+  },
+  "footer": {
+    "tagline": "Next.js プロジェクトに必要なものを、最初からすべて。",
+    "help": "お役立ちリンク",
+    "links": {
+      "contact": "お問い合わせ",
+      "cookies": "Cookie の設定"
+    },
+    "rights": "© {year} {name} — All rights reserved"
+  },
+  "contact": {
+    "title": "お問い合わせ",
+    "intro": "ご質問がありますか？メッセージをお送りください。できるだけ早くご返信します。",
+    "fields": {
+      "name": "氏名",
+      "email": "メールアドレス",
+      "subject": "件名",
+      "message": "メッセージ"
+    },
+    "placeholders": {
+      "name": "例：Emma Wilson",
+      "email": "name@example.com",
+      "subject": "どのようなご用件ですか？",
+      "message": "メッセージを入力…"
+    },
+    "errors": {
+      "required": "この項目は必須です。",
+      "tooShort": "入力内容が短すぎます。",
+      "tooLong": "入力内容が長すぎます。",
+      "email": "メールアドレスが正しくありません。"
+    },
+    "submit": "送信",
+    "sent": "メッセージを送信しました。",
+    "failed": "送信できませんでした。もう一度お試しください。",
+    "rateLimited": "送信回数が多すぎます。数分後にもう一度お試しください。"
+  },
+  "notFound": {
+    "title": "ページが見つかりません",
+    "text": "お探しのページは存在しないか、移動した可能性があります。",
+    "home": "ホームに戻る"
+  },
+  "serverError": {
+    "title": "サービスを一時的に利用できません",
+    "text": "現在このページを読み込めません。しばらくしてからもう一度お試しください。",
+    "retry": "再試行"
+  },
+  "cookies": {
+    "bannerTitle": "Cookie とローカルストレージ",
+    "bannerText": "このサイトは動作に必要な Cookie を使用します。同意いただいた場合は、表示設定（言語、テーマ）も保存します。広告やトラッキング用の Cookie は使用しません。<link>詳しく見る</link>",
+    "acceptAll": "すべて許可",
+    "essentialOnly": "必須のみ",
+    "title": "Cookie の設定",
+    "intro": "このサイトがブラウザに保存する Cookie とデータ、およびお客様の選択内容です。",
+    "columns": {
+      "name": "名前",
+      "purpose": "目的",
+      "duration": "保存期間",
+      "kind": "種類"
+    },
+    "rows": [
+      {
+        "name": "app_sid",
+        "purpose": "サイトへのリクエストを保護する匿名セッション。",
+        "duration": "24時間",
+        "kind": "必須"
+      },
+      {
+        "name": "app_consent",
+        "purpose": "Cookie に関する選択を記憶します。",
+        "duration": "6か月",
+        "kind": "必須"
+      },
+      {
+        "name": "app-preferences",
+        "purpose": "画面の設定（ローカルストレージ）。",
+        "duration": "削除するまで",
+        "kind": "必須"
+      },
+      {
+        "name": "NEXT_LOCALE",
+        "purpose": "最後に選んだ言語を記憶します。",
+        "duration": "ブラウザのセッション中",
+        "kind": "設定"
+      },
+      {
+        "name": "theme",
+        "purpose": "ライトモードまたはダークモードを記憶します（ローカルストレージ）。",
+        "duration": "削除するまで",
+        "kind": "設定"
+      }
+    ],
+    "noTracking": "このサイトは広告、分析、トラッキング用の Cookie を使用しません。「必須のみ」を選んだ場合、言語とテーマの設定は保存されません。",
+    "preferencesTitle": "お客様の選択",
+    "current": "現在の選択：",
+    "choiceAll": "すべて許可",
+    "choiceEssential": "必須のみ",
+    "choiceNone": "選択は保存されていません",
+    "saved": "選択内容を保存しました。"
+  }
+}

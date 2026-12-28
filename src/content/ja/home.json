@@ -1,0 +1,598 @@
+{
+  "hero": {
+    "badge": "v1 · Next.js 16",
+    "title": "SakuraKit でもっと速く開発",
+    "text": "以下のコンポーネントはすべてすぐに使えます。sakuraui/next からインポートし、テキストを props で渡すだけで、テーマ、ダークモード、文字の方向に対応します。",
+    "primaryCta": "コンポーネントを見る",
+    "secondaryCta": "お問い合わせフォームを試す",
+    "tertiaryCta": "仕組み"
+  },
+  "sidebar": {
+    "label": "このページの内容",
+    "components": "コンポーネント",
+    "guides": "仕組み",
+    "copy": "使い方",
+    "files": "ファイル"
+  },
+  "sections": {
+    "buttons": {
+      "title": "ボタン",
+      "description": "4 種類のスタイルと 3 つのサイズ。ページ移動には LinkButton、操作には Button を使います。loading を指定すると、読み込み表示が出てボタンが無効になります。",
+      "code": "<Button variant=\"primary\" size=\"md\" loading={isSaving}>Save</Button>\n<LinkButton href=\"/contact\" variant=\"secondary\">Contact</LinkButton>",
+      "labels": {
+        "primary": "プライマリ",
+        "secondary": "セカンダリ",
+        "ghost": "ゴースト",
+        "danger": "危険",
+        "small": "小",
+        "medium": "中",
+        "large": "大",
+        "loading": "保存中…",
+        "disabled": "無効",
+        "link": "リンクボタン",
+        "icon": "アイコン付き"
+      }
+    },
+    "badges": {
+      "title": "バッジとタグ",
+      "description": "バッジは状態を示します。タグは、フィルターのように取り外せる選択項目を表示します。",
+      "code": "<Badge tone=\"success\">Paid</Badge>\n<Tag onRemove={() => remove(id)} removeLabel=\"Remove\">React</Tag>",
+      "labels": {
+        "neutral": "標準",
+        "primary": "プライマリ",
+        "info": "情報",
+        "success": "成功",
+        "warning": "警告",
+        "danger": "危険"
+      },
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind",
+        "Zustand",
+        "Zod"
+      ],
+      "remove": "削除",
+      "restore": "タグを元に戻す"
+    },
+    "alerts": {
+      "title": "アラート",
+      "description": "状況に応じたメッセージです。danger はスクリーンリーダーですぐに読み上げられ、その他は読み上げを妨げずに通知されます。",
+      "code": "<Alert tone=\"warning\">Your session expires in 5 minutes.</Alert>\n<Note>Prices include taxes.</Note>",
+      "items": {
+        "info": "新しいバージョンがあります。ページを再読み込みしてください。",
+        "success": "変更を保存しました。",
+        "warning": "セッションはあと 5 分で切れます。",
+        "danger": "リクエストを処理できませんでした。もう一度お試しください。"
+      },
+      "note": "Note はより控えめなヒントで、フォームや価格の横の補足に使います。"
+    },
+    "typography": {
+      "title": "タイポグラフィ",
+      "description": "Heading のサイズはレベルで決まります。見出しの構造と見た目を変えたいときは size で上書きします。Text はサイズと色を指定できます。",
+      "code": "<Heading level={2}>Section</Heading>\n<Text size=\"sm\" tone=\"muted\">Supporting text</Text>",
+      "headings": [
+        "見出しレベル 1",
+        "見出しレベル 2",
+        "見出しレベル 3",
+        "見出しレベル 4"
+      ],
+      "lead": "リード文：ページやセクションを紹介する、少し大きめのテキストです。",
+      "body": "本文は標準の段落スタイルです。長い文章でも読みやすく、アラビア語では行の高さが調整されます。",
+      "muted": "控えめなテキスト。日付、ヒント、補足情報に使います。",
+      "danger": "危険テキスト。ページ内のエラーに使います。",
+      "success": "成功テキスト。ページ内の確認メッセージに使います。"
+    },
+    "forms": {
+      "title": "フォーム",
+      "description": "FormField はラベル、必須マーク、ヒントやエラーメッセージを追加し、アクセシビリティのために入力欄と関連付けます。",
+      "code": "<FormField label=\"E-mail\" htmlFor=\"email\" required error={error}>\n  <Input id=\"email\" type=\"email\" invalid={Boolean(error)} />\n</FormField>",
+      "labels": {
+        "name": "氏名",
+        "email": "メールアドレス",
+        "country": "国",
+        "message": "メッセージ",
+        "plan": "プラン",
+        "planBasic": "ベーシック",
+        "planPro": "プロ",
+        "planTeam": "チーム",
+        "terms": "利用規約に同意します",
+        "notifications": "メール通知",
+        "disabled": "無効な入力欄",
+        "submit": "送信"
+      },
+      "placeholders": {
+        "name": "Jane Doe",
+        "email": "name@example.com",
+        "message": "何か入力してください…",
+        "disabled": "編集できません"
+      },
+      "hint": "メールアドレスを第三者に共有することはありません。",
+      "error": "有効なメールアドレスを入力してください。",
+      "countries": [
+        "チュニジア",
+        "フランス",
+        "モロッコ",
+        "アルジェリア",
+        "カナダ"
+      ]
+    },
+    "cards": {
+      "title": "カード",
+      "description": "Card は基本となる面です。どのコンポーネントとも組み合わせられます。適切な意味付けには as=\"article\" や as=\"li\" を使います。",
+      "code": "<Card as=\"article\" className=\"flex flex-col gap-3\">…</Card>",
+      "items": [
+        {
+          "icon": "globe",
+          "badge": "言語",
+          "title": "多言語対応",
+          "text": "URL に言語を含め、右から左の表示と型付きの翻訳キーに対応。"
+        },
+        {
+          "icon": "moon",
+          "badge": "テーマ",
+          "title": "ライトとダーク",
+          "text": "CSS 変数を使用し、システム設定に従い、読み込み時のちらつきなし。"
+        },
+        {
+          "icon": "lock",
+          "badge": "セキュリティ",
+          "title": "最初から安全",
+          "text": "セキュリティヘッダー、署名付きセッション、送信元の確認。"
+        }
+      ],
+      "action": "詳しく見る"
+    },
+    "tabs": {
+      "title": "タブ",
+      "description": "キーボードで操作できます。矢印キーでタブを移動し、Home と End で最初と最後のタブに移動します。",
+      "code": "<Tabs label=\"Settings\" items={[{ id: \"profile\", label: \"Profile\", content: <Profile /> }]} />",
+      "label": "タブの例",
+      "items": [
+        {
+          "id": "overview",
+          "label": "概要",
+          "text": "タブを使うと、ページを離れずに関連する表示を切り替えられます。表示されるのは選択中のパネルだけです。"
+        },
+        {
+          "id": "details",
+          "label": "詳細",
+          "text": "各パネルには、テキスト、フォーム、表、その他のコンポーネントなど何でも入れられます。"
+        },
+        {
+          "id": "settings",
+          "label": "設定",
+          "text": "defaultTab を渡すと、最初に開くタブを指定できます。"
+        }
+      ]
+    },
+    "accordion": {
+      "title": "アコーディオン",
+      "description": "ブラウザ標準の details / summary で作られており、JavaScript なしで動作します。exclusive を指定すると、開く項目は常に 1 つだけになります。",
+      "code": "<Accordion items={[{ title: \"Question\", content: \"Answer\" }]} defaultOpen={0} />",
+      "items": [
+        {
+          "title": "SakuraKit とは？",
+          "text": "私たちの構成と規約、そしてどのプロジェクトにも必要な基盤を備えた出発点です。"
+        },
+        {
+          "title": "新しいプロジェクトの始め方は？",
+          "text": "フォルダーをコピーして npm install を実行し、src/lib/site.ts と色の変数を編集します。"
+        },
+        {
+          "title": "サンプルは削除できますか？",
+          "text": "はい。README に各サンプルのファイル一覧があるので、安全に削除できます。"
+        }
+      ]
+    },
+    "overlays": {
+      "title": "モーダル、ドロップダウン、ツールチップ",
+      "description": "Modal と ConfirmDialog はブラウザ標準の dialog 要素を使います（フォーカスは内側に留まり、Escape で閉じます）。Dropdown は外側のクリックか Escape で閉じます。",
+      "code": "<Modal open={open} title=\"Details\" closeLabel=\"Close\" onClose={() => setOpen(false)}>…</Modal>",
+      "openModal": "モーダルを開く",
+      "modalTitle": "モーダルのタイトル",
+      "modalText": "モーダルは 1 つの作業に集中してもらうためのものです。外側をクリックするか、Escape キーまたは閉じるボタンで閉じます。",
+      "close": "閉じる",
+      "save": "変更を保存",
+      "openConfirm": "項目を削除",
+      "confirmTitle": "この項目を削除しますか？",
+      "confirmText": "この操作は取り消せません。",
+      "confirm": "削除",
+      "cancel": "キャンセル",
+      "confirmed": "項目を削除しました。",
+      "dropdown": "ドロップダウン",
+      "dropdownItems": [
+        {
+          "label": "ホーム",
+          "href": "/"
+        },
+        {
+          "label": "お問い合わせ",
+          "href": "/contact"
+        },
+        {
+          "label": "Cookie の設定",
+          "href": "/cookies",
+          "divider": true
+        }
+      ],
+      "tooltipTrigger": "カーソルを合わせてください",
+      "tooltip": "ツールチップは短い補足を表示します。"
+    },
+    "navigation": {
+      "title": "ナビゲーション",
+      "description": "パンくずリスト（SEO 用の JSON-LD 付き）、複数ステップの手順を示すインジケーター、現在のページの前後を表示するページ送り。",
+      "code": "<Pagination page={3} totalPages={10} href={(page) => `/articles?page=${page}`} label=\"Pages\" previousLabel=\"Previous\" nextLabel=\"Next\" />",
+      "breadcrumbLabel": "パンくずリスト",
+      "breadcrumbs": [
+        "ホーム",
+        "ライブラリ",
+        "データ"
+      ],
+      "stepsLabel": "進行状況",
+      "steps": [
+        "カート",
+        "お客様情報",
+        "お支払い",
+        "完了"
+      ],
+      "paginationLabel": "ページ",
+      "previous": "前へ",
+      "next": "次へ"
+    },
+    "data": {
+      "title": "表、進捗、アバター",
+      "description": "DataTable は、型付きの列とセルの表示関数を受け取ります。Progress には読み上げ用のラベルがあり、Avatar は画像がない場合にイニシャルを表示します。",
+      "code": "<DataTable columns={columns} rows={users} rowKey={(user) => user.id} striped />",
+      "caption": "チームメンバー",
+      "columns": {
+        "name": "名前",
+        "role": "役割",
+        "status": "状態",
+        "progress": "進捗"
+      },
+      "rows": [
+        {
+          "id": "1",
+          "name": "Emma Wilson",
+          "role": "デザイナー",
+          "status": "active",
+          "progress": 82
+        },
+        {
+          "id": "2",
+          "name": "Lucas Moreau",
+          "role": "開発者",
+          "status": "away",
+          "progress": 56
+        },
+        {
+          "id": "3",
+          "name": "Sarah Martin",
+          "role": "プロダクトオーナー",
+          "status": "active",
+          "progress": 94
+        },
+        {
+          "id": "4",
+          "name": "Oliver Grant",
+          "role": "開発者",
+          "status": "offline",
+          "progress": 23
+        }
+      ],
+      "statuses": {
+        "active": "オンライン",
+        "away": "離席中",
+        "offline": "オフライン"
+      },
+      "progressLabel": "アップロードの進捗"
+    },
+    "feedback": {
+      "title": "読み込み表示と空の状態",
+      "description": "短い待ち時間には Spinner、一覧に表示するものがないときは EmptyState を使います。",
+      "code": "<EmptyState icon=\"inbox\" title=\"No messages yet\" action={<Button>New message</Button>} />",
+      "emptyTitle": "メッセージはまだありません",
+      "emptyAction": "新しいメッセージ"
+    },
+    "icons": {
+      "title": "アイコン",
+      "description": "文字色に合わせて変わるインライン SVG アイコンです。方向を示すアイコンは、右から左の表示では反転します。新しいアイコンは Icon.tsx の paths に追加します。",
+      "code": "<Icon name=\"mail\" size={20} />\n<Icon name=\"alert\" label=\"Warning\" />"
+    }
+  },
+  "guides": {
+    "eyebrow": "ガイド",
+    "title": "仕組み",
+    "intro": "すでに組み込まれている機能と、その場所、ページでの使い方を紹介します。",
+    "sections": {
+      "rendering": {
+        "title": "レンダリングと Cache Components",
+        "description": "Cache Components が有効です。すべてのページは標準で静的になり、言語ごとに事前生成されます。動的な部分は明示的に指定します。",
+        "points": [
+          "cookies()、headers()、searchParams を読み取るか connection() を呼ぶと、その部分は動的になります。<Suspense> で囲めば、ページの残りは静的なままです。",
+          "静的な部分はすぐに送信され、動的な部分は後から順に届きます（Partial Prerendering。ビルド結果では ◐ と表示）。",
+          "[locale] の layout にある generateStaticParams が、LANGUAGES の各言語ですべてのページを事前生成します。",
+          "ルートに export const instant = false を書くと、常に最新の内容が必要なページで即時ナビゲーションを無効にできます。"
+        ],
+        "files": [
+          "next.config.ts",
+          "src/app/[locale]/layout.tsx"
+        ],
+        "code": "const Page = () => (\n  <>\n    <StaticHero />\n    <Suspense fallback={<Spinner />}>\n      <UserGreeting />\n    </Suspense>\n  </>\n);\n\nconst UserGreeting = async () => {\n  const name = (await cookies()).get(\"name\")?.value;\n  return <p>Hello {name}</p>;\n};"
+      },
+      "api": {
+        "title": "API レイヤー",
+        "description": "fetch のラッパーは 1 つ、入り口は 2 つ。ブラウザはバックエンドと直接通信せず、同じドメインの /api ルートを呼び出します。",
+        "points": [
+          "request() は JSON ヘッダーを設定し、2xx 以外の応答を code、status、detail を持つ ApiError に変換します。",
+          "serverApi() はサーバー専用です。API_URL を先頭に付け、Origin、X-Api-Key、セッション ID を追加します。バックエンドの URL とキーがブラウザに届くことはありません。",
+          "browserApi() は Client Components から /api/* を呼び出します。useApi() はそれに data / error / loading を加え、アンマウント時に中断します。",
+          "データの型は types.ts に、サービスは分野ごとに 1 ファイル（articles.ts、users.ts…）にまとめます。"
+        ],
+        "files": [
+          "src/lib/api/http.ts",
+          "src/lib/api/server.ts",
+          "src/lib/api/browser.ts",
+          "src/lib/api/useApi.ts",
+          "src/lib/api/types.ts"
+        ],
+        "code": "export const getArticle = (slug: string) =>\n  serverApi<Article>(`/articles/${slug}`);\n\nconst ArticlePage = async ({ params }: PageProps<\"/[locale]/articles/[slug]\">) => {\n  const article = await getArticle((await params).slug);\n  return <Heading level={1}>{article.title}</Heading>;\n};\n\nconst { data, error, loading } = useApi<Article[]>(\"/articles?mine=1\");"
+      },
+      "caching": {
+        "title": "データキャッシュ",
+        "description": "全員に共通するデータは \"use cache\" でキャッシュします。cacheLife で期間を、cacheTag でラベルを指定し、必要なときに更新します。",
+        "points": [
+          "cacheLife(\"minutes\" | \"hours\" | \"days\" | \"max\")、または秒単位の { stale, revalidate, expire } を指定します。",
+          "キャッシュの期限が切れると、ページは裏側で再生成されます。その間も訪問者には高速な静的版が表示されます。",
+          "API ルートや webhook から revalidateTag(\"articles\", \"max\") を呼ぶとデータが古いものとして扱われ、Server Action 内の updateTag(\"articles\") は変更した本人に対してすぐに更新します。",
+          "個人データ（Cookie やセッションから読み取ったもの）は、決して \"use cache\" でキャッシュしないでください。訪問者の間で共有されてしまいます。"
+        ],
+        "files": [
+          "src/lib/api/*.ts",
+          "src/components/organisms/Footer/Footer.tsx"
+        ],
+        "code": "import { cacheLife, cacheTag } from \"next/cache\";\n\nexport const getArticles = async () => {\n  \"use cache\";\n  cacheLife(\"hours\");\n  cacheTag(\"articles\");\n  return serverApi<Article[]>(\"/articles\");\n};\n\nexport const POST = async () => {\n  revalidateTag(\"articles\", \"max\");\n  return Response.json({ ok: true });\n};"
+      },
+      "routes": {
+        "title": "API ルート",
+        "description": "src/app/api のファイルは、ブラウザ向けのエンドポイントになります。contact ルートがお手本です：送信元の確認、回数制限、検証、サービスの順に処理します。",
+        "points": [
+          "isSameOrigin(request) は他のサイトからの呼び出しを拒否します（Sec-Fetch-Site を使い、なければ Origin と Host を比較）。",
+          "createRateLimiter({ limit, windowMs }) はセッションまたは IP ごとに数え、Retry-After ヘッダー用の retryAfterS を返します。メモリ上で動くため、複数インスタンスでは Redis かバックエンドを使ってください。",
+          "リクエスト本文は、フォームと同じ zod スキーマで検証します。safeParse を使い、失敗したら 400 を返します。",
+          "エラーは { code } の形で返し、クライアント側で翻訳済みメッセージに対応付けます。"
+        ],
+        "files": [
+          "src/app/api/contact/route.ts",
+          "src/lib/server/request.ts",
+          "src/lib/server/rateLimit.ts"
+        ],
+        "code": "const limiter = createRateLimiter({ limit: 5, windowMs: 10 * 60 * 1000 });\n\nexport const POST = async (request: Request) => {\n  if (!isSameOrigin(request)) return Response.json({ code: \"FORBIDDEN\" }, { status: 403 });\n  const { allowed } = limiter.hit((await getSessionId()) ?? \"anonymous\");\n  if (!allowed) return Response.json({ code: \"RATE_LIMITED\" }, { status: 429 });\n  const parsed = schema.safeParse(await request.json().catch(() => null));\n  if (!parsed.success) return Response.json({ code: \"VALIDATION\" }, { status: 400 });\n  return Response.json(await createThing(parsed.data));\n};"
+      },
+      "cookies": {
+        "title": "Cookie と同意",
+        "description": "GDPR に配慮した構成です。必須 Cookie は常に使用し、設定の保存は「すべて許可」の後だけ。バナーと Cookie ページは組み込み済みです。",
+        "points": [
+          "CookieBanner は選択されるまで表示されます。別のページに移動すると「必須のみ」とみなされます。",
+          "useConsent() は \"all\"、\"essential\"、null（未選択）、undefined（サーバーでの描画時）のいずれかを返します。",
+          "設定（テーマ、言語、レイアウト…）を保存する前に preferencesAllowed() を確認します。saveConsent(\"essential\") は保存済みの内容も消去します。",
+          "設定の保存が許可されていない場合、proxy が NEXT_LOCALE Cookie を削除します。",
+          "追加した Cookie はすべてメッセージの cookies.rows に記載してください。/cookies ページがその表を表示します。"
+        ],
+        "files": [
+          "src/lib/consent.ts",
+          "src/lib/useConsent.ts",
+          "src/components/organisms/CookieBanner",
+          "src/app/[locale]/cookies/page.tsx"
+        ],
+        "code": "const consent = useConsent();\n\nconst remember = (layout: string) => {\n  if (!preferencesAllowed()) return;\n  localStorage.setItem(\"layout\", layout);\n};\n\nif (consent === null) return <Note>Choose your cookie settings first.</Note>;"
+      },
+      "session": {
+        "title": "匿名セッション",
+        "description": "すべての訪問者に、HMAC で署名された匿名セッション Cookie が発行されます。作成と更新は proxy が行います。アカウントなしの訪問者とリクエストを結び付けるために使います。",
+        "points": [
+          "Cookie <SITE_KEY>_sid：httpOnly、SameSite=Lax、24 時間有効、1 時間後に更新。COOKIE_SECURE=false でない限り、本番環境では Secure になります。",
+          "getSessionId() は Server Components と API ルートでこれを読み取ります（コードは動的になります）。",
+          "getClientContext() はバックエンドに渡す { sessionId, ip } を返します。IP は TRUST_PROXY=true のときだけ信頼されます。",
+          "本番環境では SESSION_SECRET が必須で、ないとサイトはページを表示しません。変更するとすべてのセッションが終了します。"
+        ],
+        "files": [
+          "src/proxy.ts",
+          "src/lib/server/session.ts",
+          "src/lib/server/request.ts"
+        ],
+        "code": "const client = await getClientContext();\nconst order = await serverApi<Order>(\"/orders\", { method: \"POST\", body }, client ?? undefined);"
+      },
+      "i18n": {
+        "title": "翻訳と右から左の表示",
+        "description": "next-intl を使い、すべての URL に言語が入ります（/en、/fr、/ja…）。メッセージのキーは en.json から型付けされるため、入力ミスはビルドエラーになります。",
+        "points": [
+          "翻訳はページと organisms で行います。サーバーでは getTranslations()、コンポーネントでは useTranslations()。atoms と molecules は文字列を受け取るだけです。",
+          "画面の文言は src/messages/<locale>.json に、長めのページ内容は src/content/<locale>/<page>.json に置き、getContent() で読み込みます。",
+          "Client Components に渡されるのは、NextIntlClientProvider（layout.tsx）に記載したグループだけです。",
+          "言語を保つには @/i18n/navigation の Link、redirect、useRouter を使います。ms-/me-/start-/end- クラスを使うと、アラビア語でレイアウトが反転します。",
+          "言語は src/lib/site.ts の LANGUAGES で選びます。どの言語コードでも使え、先頭が標準の言語です。1 言語だけなら切り替えは非表示になります。未翻訳のテキストは英語で表示されます。",
+          "いずれかの言語でキーが足りないと、npm run check:i18n が失敗します。"
+        ],
+        "files": [
+          "src/i18n/routing.ts",
+          "src/messages/*.json",
+          "src/content/*",
+          "src/lib/content.ts",
+          "scripts/check-i18n.mjs"
+        ],
+        "code": "const t = await getTranslations(\"contact\");\n<PageHeader title={t(\"title\")} subtitle={t(\"intro\")} />\n\nconst t = useTranslations(\"cart\");\nt(\"items\", { count: 3 });\n\n<Link href=\"/contact\">…</Link>"
+      },
+      "seo": {
+        "title": "SEO",
+        "description": "すべてのページの canonical と hreflang リンク、Open Graph と Twitter のタグを 1 つの関数で設定します。サイトマップ、robots、共有画像は自動生成されます。",
+        "points": [
+          "各ページに export const generateMetadata = () => pageMetadata({ path, title, description }) を書きます。",
+          "src/lib/site.ts で、公開パスは sitemapPaths に、非公開パスは privatePaths に追加します。",
+          "構造化データには <JsonLd data={…} /> を使います。Breadcrumbs は BreadcrumbList を自動で追加します。",
+          "検証環境では SEO_INDEXING=false にします。robots.txt がすべてを拒否し、全ページが noindex になります。",
+          "ページの metadata に robots: noIndex を指定すると、そのページだけを非表示にできます（検索結果、アカウントページなど）。"
+        ],
+        "files": [
+          "src/lib/seo.ts",
+          "src/lib/siteUrl.ts",
+          "src/app/sitemap.ts",
+          "src/app/robots.ts",
+          "src/app/[locale]/opengraph-image.tsx"
+        ],
+        "code": "export const generateMetadata = async (): Promise<Metadata> => {\n  const t = await getTranslations(\"contact\");\n  return pageMetadata({ path: \"/contact\", title: t(\"title\"), description: t(\"intro\") });\n};"
+      },
+      "validation": {
+        "title": "フォームと検証",
+        "description": "画面には react-hook-form、ルールには zod を使い、サーバーでも同じスキーマを使います。ContactForm が完全な例です。",
+        "points": [
+          "スキーマは src/lib/forms/<name>.ts に置きます。エラーメッセージは文章ではなく翻訳キー（\"tooShort\"、\"email\"）です。",
+          "useForm({ resolver: zodResolver(schema) }) を使い、Input / Select / Textarea に register() を付け、エラーは FormField で表示します。",
+          "browserApi() で送信し、ApiError の status や code を翻訳済みの Alert に対応付けます。",
+          "API ルートでも safeParse で再検証します。ブラウザからの値は決して信用しないでください。"
+        ],
+        "files": [
+          "src/lib/forms/contact.ts",
+          "src/components/organisms/ContactForm",
+          "src/app/api/contact/route.ts"
+        ],
+        "code": "export const signupSchema = z.object({\n  email: z.email(\"email\"),\n  password: z.string().min(8, \"tooShort\"),\n});\n\nconst { register, handleSubmit, formState: { errors } } = useForm({\n  resolver: zodResolver(signupSchema),\n});"
+      },
+      "state": {
+        "title": "クライアントの状態",
+        "description": "Client Components 間で共有する状態には Zustand を使います。保存されたストアはマウント後に復元されるので、サーバーの HTML と最初の描画は常に一致します。",
+        "points": [
+          "ストアは src/lib/stores/ に、persist() と skipHydration: true を付けて作成します。",
+          "保存するストアはすべて StoreHydrator に登録します。クライアントで一度だけ persist.rehydrate() を呼び出します。",
+          "残しておくもの（カート）には localStorage、1 回の訪問だけのもの（購入手続き中の内容）には sessionStorage を使います。",
+          "そこに保存する個人設定は、同意の内容に従う必要があります（「Cookie と同意」を参照）。"
+        ],
+        "files": [
+          "src/lib/stores/preferences.ts",
+          "src/lib/StoreHydrator.tsx"
+        ],
+        "code": "export const useCartStore = create<CartState>()(\n  persist((set) => ({ items: [], add: (item) => set((s) => ({ items: [...s.items, item] })) }), {\n    name: `${SITE_KEY}-cart`,\n    skipHydration: true,\n  }),\n);\n\nconst count = useCartStore((state) => state.items.length);"
+      },
+      "security": {
+        "title": "セキュリティ",
+        "description": "新しいプロジェクトを安全に始められる初期設定です。",
+        "points": [
+          "next.config.ts で全ルートにセキュリティヘッダーを設定：nosniff、frame-ancestors none、HSTS、Permissions-Policy、Referrer-Policy。",
+          "秘密情報を含むファイルには import \"server-only\" を書きます。Client Component からインポートするとビルドが失敗します。",
+          "ブラウザに届くのは NEXT_PUBLIC_* 変数だけです。秘密情報は決して入れないでください。",
+          "すべての POST ルートで送信元の確認と回数制限を行い、すべてを zod で検証します。",
+          "poweredByHeader は無効です。Docker イメージは root 以外のユーザーで動作します。"
+        ],
+        "files": [
+          "next.config.ts",
+          "src/proxy.ts",
+          "src/lib/server/*"
+        ],
+        "code": "import \"server-only\";\n\nconst API_KEY = process.env.API_KEY;"
+      },
+      "deploy": {
+        "title": "環境とデプロイ",
+        "description": "設定は環境変数から読み込まれ、.env.example に説明があります。Docker イメージは Next の standalone 出力を使います。",
+        "points": [
+          "ローカル：.env.example を .env.local にコピーします。本番で必須なのは SESSION_SECRET です（バックエンドを呼ぶ場合は API_URL も）。",
+          "ビルド時の変数（API_URL、APP_ORIGIN、SITE_URL、SEO_INDEXING…）は Docker のビルド引数です。秘密情報は実行時に .env.docker で渡します。",
+          "社内 proxy を経由する場合は CA_BUNDLE を設定し、npm ci と API 呼び出しがその証明書を信頼するようにします。",
+          "GET /api/health は、ロードバランサーや稼働監視のために { status: \"ok\" } を返します。",
+          "npm run check は lint、型チェック、翻訳チェックを実行します。push の前に必ず実行してください。"
+        ],
+        "files": [
+          ".env.example",
+          "Dockerfile",
+          "docker-compose.yml",
+          "src/app/api/health/route.ts"
+        ],
+        "code": "cp .env.example .env.local\nnpm run check && npm run build\n\ndocker compose build && docker compose up -d\ncurl http://localhost:3000/api/health"
+      }
+    },
+    "theming": {
+      "title": "テーマの変更",
+      "description": "サイトの色、影、角の丸みはすべて、src/app/globals.css の先頭にある 1 つの CSS 変数ブロックで決まります。コンポーネントは色を直接指定しないので、このブロックを編集するだけでブランドを変更できます。",
+      "swatchesTitle": "色の変数",
+      "swatchesText": "この見本は実際の変数で描かれています。ヘッダーでダークモードに切り替えると、両方の値を確認できます。",
+      "tokens": {
+        "primary": "ボタン、リンク、フォーカス枠、選択中のタブ、スイッチ、進捗",
+        "primaryHover": "主要な要素と色付きリンクのホバー時",
+        "primarySoft": "アイコンや選択項目の背景の淡い色（primary から生成）",
+        "background": "ページの背景",
+        "surface": "カード、入力欄、ヘッダー、ダイアログ",
+        "heading": "見出しと強調テキスト",
+        "foreground": "本文",
+        "mutedForeground": "補足テキスト、ヒント、日付",
+        "muted": "控えめな背景：表の見出し、コードブロック",
+        "border": "カードとセクションの枠線",
+        "input": "入力欄の枠線",
+        "band": "暗い帯：トップの紹介部分とフッター",
+        "info": "情報のアラートとバッジ",
+        "success": "成功のアラートとバッジ、確認",
+        "warning": "警告のアラートとバッジ",
+        "danger": "エラー、削除ボタン、危険のアラート"
+      },
+      "stepsTitle": "4 ステップでテーマを変更",
+      "steps": [
+        {
+          "title": "変数を開く",
+          "text": "src/app/globals.css を開きます。先頭の :root ブロックに、すべての変数が 1 行に 1 つずつ並んでいます。",
+          "code": ":root {\n  color-scheme: light dark;\n  --sakura-background: light-dark(#fbf8fe, #0f0a18);\n  --sakura-primary: light-dark(#7c3aed, #c4a1ff);\n  …\n}"
+        },
+        {
+          "title": "ブランドの色を設定",
+          "text": "各変数は light-dark(<ライトの値>, <ダークの値>) の形です。同じ行の 2 つの値を変更します。まず --sakura-primary、--sakura-primary-hover、--sakura-primary-end（グラデーションの終わり）から始めましょう。画面の大部分がこれで決まります。",
+          "code": "--sakura-primary: light-dark(#1d4ed8, #93c5fd);\n--primary-hover: light-dark(#1e40af, #bfdbfe);\n--primary-end: light-dark(#4338ca, #a5b4fc);"
+        },
+        {
+          "title": "面、テキスト、帯を調整",
+          "text": "--sakura-background、--sakura-surface、--sakura-heading、--sakura-foreground、--sakura-band をブランドに合わせます。淡い色（bg-primary-soft、bg-danger-soft…）はこれらの値から自動で作られます。",
+          "code": "--sakura-band: light-dark(#172554, #0b1229);\n--heading: light-dark(#1e1b4b, #ffffff);"
+        },
+        {
+          "title": "形とフォント",
+          "text": "--sakura-radius は rounded-sm 要素の角の丸みを決めます。フォントは src/app/[locale]/layout.tsx で next/font を使って読み込みます。インポートを差し替え、--font-latin / --font-display（見出し）/ --font-arabic の変数はそのまま残してください。",
+          "code": "--sakura-radius: 8px;\n\nconst latin = Inter({ variable: \"--font-latin\", subsets: [\"latin\"] });"
+        }
+      ],
+      "recipesTitle": "よくある変更",
+      "recipes": [
+        {
+          "title": "グラデーションなしの単色",
+          "text": "サイト全体なら src/lib/site.ts の GRADIENTS を false にします。一部だけなら、囲む要素に data-gradients=\"off\" を付けます。",
+          "code": "export const GRADIENTS: boolean = false;\n\n<div data-gradients=\"off\">…</div>"
+        },
+        {
+          "title": "新しい色を追加",
+          "text": ":root で変数を宣言し、@theme inline で Tailwind に公開します。bg-highlight、text-highlight、border-highlight… が使えるようになります。",
+          "code": ":root {\n  --highlight: light-dark(#f97316, #fb923c);\n}\n\n@theme inline {\n  --color-highlight: var(--highlight);\n}"
+        },
+        {
+          "title": "ライトまたはダークのみ",
+          "text": ":root の color-scheme を 1 つの値にし、Header から ThemeToggle を外します。",
+          "code": ":root {\n  color-scheme: light;\n}"
+        },
+        {
+          "title": "ダークモードだけの微調整",
+          "text": "dark: はシステム設定と切り替えボタンの両方に従います。同じ調整を繰り返すなら、変数にするのがおすすめです。",
+          "code": "<div className=\"border-border dark:border-primary\">…</div>"
+        },
+        {
+          "title": "影",
+          "text": "shadow-card と shadow-lift は --sakura-shadow-color、--sakura-shadow-color-soft、--sakura-shadow-color-strong から作られ、それぞれライトとダークの値を持ちます。",
+          "code": "--sakura-shadow-color: light-dark(rgb(17 24 39 / 0.22), rgb(0 0 0 / 0.6));"
+        }
+      ],
+      "rulesTitle": "ルール",
+      "rules": [
+        "変数に対応するクラス（bg-surface、text-heading、border-border、bg-primary…）だけを使い、コンポーネントで hex の色や bg-blue-600 のような Tailwind のクラスは使わないでください。",
+        "変数の名前は変えないでください。コンポーネントが依存しています。変えるのは値だけです。",
+        "--sakura-primary を変えたらコントラストを確認します。--sakura-primary-foreground は、ライトでもダークでも、--sakura-primary と --sakura-primary-end の上で読める必要があります。",
+        "ThemeScript が最初の描画前に訪問者の選択を適用するため、ちらつきません。選択が保存されていなければシステム設定に従います。",
+        "印刷では常にライトの値が使われ、帯は白になります。"
+      ],
+      "code": ":root {\n  --sakura-primary: light-dark(#1d4ed8, #93c5fd);\n  --sakura-primary-hover: light-dark(#1e40af, #bfdbfe);\n  --sakura-primary-end: light-dark(#4338ca, #a5b4fc);\n  --sakura-band: light-dark(#172554, #0b1229);\n  --sakura-radius: 8px;\n}"
+    }
+  }
+}

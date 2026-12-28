@@ -1,0 +1,43 @@
+{
+  "name": "create-sakurakit",
+  "version": "0.1.0",
+  "description": "Create a Next.js project with SakuraKit: components, theming, any language, SEO, forms and security, ready from day one.",
+  "keywords": [
+    "create",
+    "nextjs",
+    "starter",
+    "boilerplate",
+    "template",
+    "tailwindcss",
+    "i18n",
+    "sakurakit"
+  ],
+  "license": "MIT",
+  "author": "Nour",
+  "homepage": "https://github.com/NourAz77/sakurakit/tree/main/packages/create-sakurakit#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NourAz77/sakurakit.git",
+    "directory": "packages/create-sakurakit"
+  },
+  "bugs": "https://github.com/NourAz77/sakurakit/issues",
+  "type": "module",
+  "bin": {
+    "create-sakurakit": "index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "lib",
+    "template"
+  ],
+  "engines": {
+    "node": "^20.19 || ^22.13 || >=24"
+  },
+  "scripts": {
+    "template": "node build-template.mjs",
+    "test": "node build-template.mjs && node --test test/*.test.mjs",
+    "posttest": "node build-template.mjs --clean",
+    "prepack": "node build-template.mjs",
+    "postpack": "node build-template.mjs --clean"
+  }
+}

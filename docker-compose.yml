@@ -1,0 +1,28 @@
+services:
+  web:
+    image: ${IMAGE_NAME:-sakurakit}
+    build:
+      context: .
+      args:
+        API_URL: ${BUILD_API_URL:-http://host.docker.internal:8000/api/v1}
+        APP_ORIGIN: ${APP_ORIGIN:-http://localhost:3000}
+        SITE_URL: ${SITE_URL:-}
+        SEO_INDEXING: ${SEO_INDEXING:-true}
+        GOOGLE_SITE_VERIFICATION: ${GOOGLE_SITE_VERIFICATION:-}
+        BING_SITE_VERIFICATION: ${BING_SITE_VERIFICATION:-}
+      secrets:
+        - ca
+      extra_hosts:
+        - host.docker.internal:host-gateway
+    env_file:
+      - path: .env.docker
+        required: false
+    extra_hosts:
+      - host.docker.internal:host-gateway
+    ports:
+      - ${WEB_PORT:-3000}:3000
+    restart: unless-stopped
+
+secrets:
+  ca:
+    file: ${CA_BUNDLE:-/etc/ssl/certs/ca-certificates.crt}

@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "title": "SakuraKit",
+    "description": "A ready-to-use Next.js foundation: i18n, theming, SEO, forms and API."
+  },
+  "common": {
+    "breadcrumbs": "Breadcrumb",
+    "skipToContent": "Skip to content",
+    "close": "Close",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "loading": "Loading…"
+  },
+  "header": {
+    "menu": "Main menu",
+    "nav": {
+      "home": "Home",
+      "contact": "Contact"
+    },
+    "switchLanguage": "Change language",
+    "theme": "Toggle theme"
+  },
+  "footer": {
+    "tagline": "Everything your Next.js project needs, ready from day one.",
+    "help": "Useful links",
+    "links": {
+      "contact": "Contact us",
+      "cookies": "Cookie settings"
+    },
+    "rights": "© {year} {name} — All rights reserved"
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "Got a question? Write to us and we will get back to you quickly.",
+    "fields": {
+      "name": "Full name",
+      "email": "E-mail address",
+      "subject": "Subject",
+      "message": "Message"
+    },
+    "placeholders": {
+      "name": "e.g. Emma Wilson",
+      "email": "name@example.com",
+      "subject": "What is it about?",
+      "message": "Your message…"
+    },
+    "errors": {
+      "required": "This field is required.",
+      "tooShort": "This field is too short.",
+      "tooLong": "This field is too long.",
+      "email": "Invalid e-mail address."
+    },
+    "submit": "Send",
+    "sent": "Your message has been sent.",
+    "failed": "Sending failed. Please try again.",
+    "rateLimited": "Too many messages. Please try again in a few minutes."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The page you are looking for does not exist or has been moved.",
+    "home": "Back to home"
+  },
+  "serverError": {
+    "title": "Service temporarily unavailable",
+    "text": "We can't load this page right now. Please try again in a moment.",
+    "retry": "Try again"
+  },
+  "cookies": {
+    "bannerTitle": "Cookies and local storage",
+    "bannerText": "This site uses cookies it needs to work. With your consent, it also remembers your display preferences (language, theme). No advertising or tracking cookies. <link>Learn more</link>",
+    "acceptAll": "Accept all",
+    "essentialOnly": "Essential only",
+    "title": "Cookie settings",
+    "intro": "The cookies and data this site stores in your browser, and your choice.",
+    "columns": {
+      "name": "Name",
+      "purpose": "Purpose",
+      "duration": "Duration",
+      "kind": "Type"
+    },
+    "rows": [
+      { "name": "app_sid", "purpose": "Anonymous session that secures your requests to the site.", "duration": "24 hours", "kind": "Essential" },
+      { "name": "app_consent", "purpose": "Remembers your cookie choice.", "duration": "6 months", "kind": "Essential" },
+      { "name": "app-preferences", "purpose": "Interface preferences (local storage).", "duration": "Until deleted", "kind": "Essential" },
+      { "name": "NEXT_LOCALE", "purpose": "Remembers the last language you chose.", "duration": "Browser session", "kind": "Preference" },
+      { "name": "theme", "purpose": "Remembers light or dark mode (local storage).", "duration": "Until deleted", "kind": "Preference" }
+    ],
+    "noTracking": "This site uses no advertising, analytics or tracking cookies. If you choose “Essential only”, your language and theme preferences are not saved.",
+    "preferencesTitle": "Your choice",
+    "current": "Current choice:",
+    "choiceAll": "All accepted",
+    "choiceEssential": "Essential only",
+    "choiceNone": "No choice saved",
+    "saved": "Your choice has been saved."
+  }
+}

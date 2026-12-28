@@ -1,0 +1,121 @@
+{
+  "metadata": {
+    "title": "SakuraKit",
+    "description": "Socle Next.js prêt à l'emploi : i18n, thème, SEO, formulaires et API."
+  },
+  "common": {
+    "breadcrumbs": "Fil d'Ariane",
+    "skipToContent": "Aller au contenu",
+    "close": "Fermer",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "loading": "Chargement…"
+  },
+  "header": {
+    "menu": "Menu principal",
+    "nav": {
+      "home": "Accueil",
+      "contact": "Contact"
+    },
+    "switchLanguage": "Changer de langue",
+    "theme": "Changer de thème"
+  },
+  "footer": {
+    "tagline": "Tout ce qu’il faut à votre projet Next.js, prêt dès le premier jour.",
+    "help": "Liens utiles",
+    "links": {
+      "contact": "Nous contacter",
+      "cookies": "Gestion des cookies"
+    },
+    "rights": "© {year} {name} — Tous droits réservés"
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "Une question ? Écrivez-nous, nous vous répondrons rapidement.",
+    "fields": {
+      "name": "Nom complet",
+      "email": "Adresse e-mail",
+      "subject": "Objet",
+      "message": "Message"
+    },
+    "placeholders": {
+      "name": "Ex. : Emma Wilson",
+      "email": "nom@exemple.com",
+      "subject": "L'objet de votre message",
+      "message": "Votre message…"
+    },
+    "errors": {
+      "required": "Ce champ est obligatoire.",
+      "tooShort": "Ce champ est trop court.",
+      "tooLong": "Ce champ est trop long.",
+      "email": "Adresse e-mail invalide."
+    },
+    "submit": "Envoyer",
+    "sent": "Votre message a bien été envoyé.",
+    "failed": "L'envoi a échoué. Veuillez réessayer.",
+    "rateLimited": "Trop d'envois. Veuillez réessayer dans quelques minutes."
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "text": "La page que vous cherchez n'existe pas ou a été déplacée.",
+    "home": "Retour à l'accueil"
+  },
+  "serverError": {
+    "title": "Service momentanément indisponible",
+    "text": "Nous n'arrivons pas à charger cette page pour le moment. Veuillez réessayer dans quelques instants.",
+    "retry": "Réessayer"
+  },
+  "cookies": {
+    "bannerTitle": "Cookies et stockage local",
+    "bannerText": "Ce site utilise des cookies nécessaires à son fonctionnement. Avec votre accord, il retient aussi vos préférences d'affichage (langue, thème). Aucun cookie publicitaire ni de suivi. <link>En savoir plus</link>",
+    "acceptAll": "Tout accepter",
+    "essentialOnly": "Essentiels uniquement",
+    "title": "Gestion des cookies",
+    "intro": "Les cookies et données enregistrés par ce site dans votre navigateur, et votre choix.",
+    "columns": {
+      "name": "Nom",
+      "purpose": "Utilité",
+      "duration": "Durée",
+      "kind": "Type"
+    },
+    "rows": [
+      {
+        "name": "app_sid",
+        "purpose": "Session anonyme qui sécurise vos échanges avec le site.",
+        "duration": "24 heures",
+        "kind": "Essentiel"
+      },
+      {
+        "name": "app_consent",
+        "purpose": "Retient votre choix concernant les cookies.",
+        "duration": "6 mois",
+        "kind": "Essentiel"
+      },
+      {
+        "name": "app-preferences",
+        "purpose": "Préférences d'interface (stockage local).",
+        "duration": "Jusqu'à suppression",
+        "kind": "Essentiel"
+      },
+      {
+        "name": "NEXT_LOCALE",
+        "purpose": "Retient la dernière langue choisie.",
+        "duration": "Session du navigateur",
+        "kind": "Préférence"
+      },
+      {
+        "name": "theme",
+        "purpose": "Retient le mode clair ou sombre (stockage local).",
+        "duration": "Jusqu'à suppression",
+        "kind": "Préférence"
+      }
+    ],
+    "noTracking": "Ce site n'utilise aucun cookie publicitaire, de mesure d'audience ou de suivi. Si vous choisissez « Essentiels uniquement », vos préférences de langue et de thème ne sont pas enregistrées.",
+    "preferencesTitle": "Votre choix",
+    "current": "Choix actuel :",
+    "choiceAll": "Tout accepté",
+    "choiceEssential": "Essentiels uniquement",
+    "choiceNone": "Aucun choix enregistré",
+    "saved": "Votre choix a été enregistré."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "name": "sakuraui",
+  "version": "0.1.0",
+  "description": "React components with light and dark mode, right-to-left support and optional gradients. Works with Next.js, Vite and any React app, with or without Tailwind.",
+  "keywords": [
+    "react",
+    "nextjs",
+    "components",
+    "ui",
+    "design-system",
+    "dark-mode",
+    "rtl",
+    "accessible",
+    "sakuraui"
+  ],
+  "license": "MIT",
+  "author": "Nour",
+  "homepage": "https://github.com/NourAz77/sakurakit/tree/main/packages/sakuraui#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NourAz77/sakurakit.git",
+    "directory": "packages/sakuraui"
+  },
+  "bugs": "https://github.com/NourAz77/sakurakit/issues",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/react/index.d.ts",
+      "default": "./dist/react/index.js"
+    },
+    "./next": {
+      "types": "./dist/next/index.d.ts",
+      "default": "./dist/next/index.js"
+    },
+    "./styles.css": "./dist/styles.css",
+    "./tailwind.css": "./dist/tailwind.css",
+    "./package.json": "./package.json"
+  },
+  "types": "./dist/react/index.d.ts",
+  "typesVersions": {
+    "*": {
+      "next": [
+        "./dist/next/index.d.ts"
+      ]
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": [
+    "*.css"
+  ],
+  "scripts": {
+    "build": "node build.mjs",
+    "clean": "node build.mjs --clean",
+    "test": "node build.mjs && node --test test/*.test.mjs",
+    "prepare": "node build.mjs"
+  },
+  "peerDependencies": {
+    "next": ">=15",
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.7.3"
+  },
+  "peerDependenciesMeta": {
+    "next": {
+      "optional": true
+    }
+  }
+}

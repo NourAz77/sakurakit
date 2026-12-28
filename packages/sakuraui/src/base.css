@@ -1,0 +1,132 @@
+:where(:root) {
+  color-scheme: light;
+
+  --sakura-background: light-dark(#fbf8fe, #0f0a18);
+  --sakura-surface: light-dark(#ffffff, #191226);
+  --sakura-foreground: light-dark(#544b63, #e0d9ea);
+  --sakura-heading: light-dark(#1f1235, #fbf8ff);
+  --sakura-muted: light-dark(#f4eefb, #221933);
+  --sakura-muted-foreground: light-dark(#6c627c, #a89db9);
+  --sakura-border: light-dark(#e7ddf2, #32264a);
+  --sakura-input: light-dark(#cdbfde, #46365f);
+
+  --sakura-primary: light-dark(#7c3aed, #c4a1ff);
+  --sakura-primary-hover: light-dark(#6425cf, #dac5ff);
+  --sakura-primary-foreground: light-dark(#ffffff, #220a35);
+  --sakura-primary-end: light-dark(#d02673, #ff9ecb);
+  --sakura-accent: #ff7eb6;
+
+  --sakura-info: light-dark(#0284c7, #38bdf8);
+  --sakura-success: light-dark(#4f46e5, #a5b4fc);
+  --sakura-warning: light-dark(#d97706, #fbbf24);
+  --sakura-danger: light-dark(#dc2626, #f87171);
+
+  --sakura-badge: light-dark(#ece3f7, #2b203f);
+  --sakura-badge-foreground: light-dark(#463a5a, #e0d9ea);
+
+  --sakura-band: light-dark(#1e0b3a, #150828);
+  --sakura-band-foreground: #ffffff;
+  --sakura-band-muted: light-dark(rgb(255 255 255 / 0.8), #c0b3d3);
+  --sakura-band-border: light-dark(rgb(255 255 255 / 0.14), #35224f);
+
+  --sakura-shadow-color: light-dark(rgb(60 20 110 / 0.2), rgb(0 0 0 / 0.6));
+  --sakura-shadow-color-strong: light-dark(rgb(60 20 110 / 0.36), rgb(0 0 0 / 0.8));
+  --sakura-shadow-color-soft: light-dark(rgb(60 20 110 / 0.05), rgb(0 0 0 / 0.35));
+
+  --sakura-radius: 0.75rem;
+}
+
+.sakura-band-glow {
+  background:
+    radial-gradient(38% 60% at 98% 100%, color-mix(in srgb, var(--sakura-accent) 62%, transparent), transparent 100%),
+    radial-gradient(48% 85% at 78% 0%, color-mix(in srgb, oklch(from var(--sakura-primary) 0.6 0.22 h) 62%, transparent), transparent 100%),
+    radial-gradient(60% 90% at 58% 112%, color-mix(in srgb, oklch(from var(--sakura-primary-end) 0.56 0.2 h) 70%, transparent), transparent 100%);
+}
+[dir="rtl"] .sakura-band-glow {
+  scale: -1 1;
+}
+
+[data-gradients="off"] {
+  --sakura-primary-end: var(--sakura-primary) !important;
+}
+[data-gradients="off"] .sakura-band-glow {
+  display: none;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+}
+[data-theme="system"] {
+  color-scheme: light dark;
+}
+
+.sakura-page {
+  background-color: var(--sakura-background);
+  color: var(--sakura-foreground);
+}
+
+:lang(ar) [class*="sk:tracking-"] {
+  letter-spacing: normal;
+}
+
+[class*="sk:"],
+[class*="sk:"]::before,
+[class*="sk:"]::after,
+[class*="sk:"]::backdrop {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border: 0 solid;
+}
+:where(h1, h2, h3, h4)[class*="sk:"] {
+  font-size: inherit;
+  font-weight: inherit;
+  letter-spacing: inherit;
+}
+:where(a)[class*="sk:"] {
+  color: inherit;
+  font-weight: inherit;
+  text-decoration: inherit;
+}
+:where(button, input, select, textarea)[class*="sk:"] {
+  font: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  background-color: transparent;
+  border-radius: 0;
+  opacity: 1;
+}
+:where(button)[class*="sk:"]:where(:not(:disabled)) {
+  cursor: pointer;
+}
+:where(input[type="checkbox"], input[type="radio"])[class*="sk:"] {
+  margin: 0;
+}
+:where(textarea)[class*="sk:"] {
+  resize: vertical;
+}
+:where(ol, ul)[class*="sk:"] {
+  list-style: none;
+}
+:where(svg, img)[class*="sk:"] {
+  display: block;
+  vertical-align: middle;
+}
+:where(img)[class*="sk:"] {
+  max-width: 100%;
+  height: auto;
+}
+:where(table)[class*="sk:"] {
+  border-collapse: collapse;
+  border-color: inherit;
+  text-indent: 0;
+}
+:where(summary)[class*="sk:"] {
+  display: list-item;
+}
+[class*="sk:"][hidden] {
+  display: none;
+}

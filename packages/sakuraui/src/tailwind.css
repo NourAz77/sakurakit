@@ -1,0 +1,49 @@
+@theme inline {
+  --color-background: var(--sakura-background);
+  --color-surface: var(--sakura-surface);
+  --color-foreground: var(--sakura-foreground);
+  --color-heading: var(--sakura-heading);
+  --color-muted: var(--sakura-muted);
+  --color-muted-foreground: var(--sakura-muted-foreground);
+  --color-border: var(--sakura-border);
+  --color-input: var(--sakura-input);
+  --color-primary: var(--sakura-primary);
+  --color-primary-hover: var(--sakura-primary-hover);
+  --color-primary-foreground: var(--sakura-primary-foreground);
+  --color-primary-soft: color-mix(in srgb, var(--sakura-primary) 14%, var(--sakura-surface));
+  --color-accent: var(--sakura-accent);
+  --background-image-brand: linear-gradient(110deg, var(--sakura-primary), var(--sakura-primary-end));
+  --color-info: var(--sakura-info);
+  --color-info-soft: color-mix(in srgb, var(--sakura-info) 14%, var(--sakura-surface));
+  --color-success: var(--sakura-success);
+  --color-success-soft: color-mix(in srgb, var(--sakura-success) 14%, var(--sakura-surface));
+  --color-warning: var(--sakura-warning);
+  --color-warning-soft: color-mix(in srgb, var(--sakura-warning) 16%, var(--sakura-surface));
+  --color-danger: var(--sakura-danger);
+  --color-danger-soft: color-mix(in srgb, var(--sakura-danger) 14%, var(--sakura-surface));
+  --color-badge: var(--sakura-badge);
+  --color-badge-foreground: var(--sakura-badge-foreground);
+  --color-band: var(--sakura-band);
+  --color-band-foreground: var(--sakura-band-foreground);
+  --color-band-muted: var(--sakura-band-muted);
+  --color-band-border: var(--sakura-band-border);
+
+  --shadow-card: 0 1px 2px var(--sakura-shadow-color-soft), 0 14px 32px -18px var(--sakura-shadow-color);
+  --shadow-lift: 0 2px 4px var(--sakura-shadow-color-soft), 0 22px 44px -20px var(--sakura-shadow-color-strong);
+
+  --font-heading: var(--sakura-font-heading, inherit);
+  --radius-sm: var(--sakura-radius);
+}
+
+@custom-variant plain (&:where([data-gradients="off"], [data-gradients="off"] *));
+
+@custom-variant dark {
+  &:where([data-theme="dark"], [data-theme="dark"] *) {
+    @slot;
+  }
+  @media (prefers-color-scheme: dark) {
+    &:where([data-theme="system"], [data-theme="system"] *) {
+      @slot;
+    }
+  }
+}

@@ -1,0 +1,598 @@
+{
+  "hero": {
+    "badge": "v1 · Next.js 16",
+    "title": "Construisez plus vite avec SakuraKit",
+    "text": "Tous les composants ci-dessous sont prêts à l’emploi : importez-les depuis sakuraui/next, passez vos textes en props, et ils suivent le thème, le mode sombre et le sens de lecture.",
+    "primaryCta": "Voir les composants",
+    "secondaryCta": "Essayer le formulaire de contact",
+    "tertiaryCta": "Comment ça marche"
+  },
+  "sidebar": {
+    "label": "Sur cette page",
+    "components": "Composants",
+    "guides": "Comment ça marche",
+    "copy": "Utilisation",
+    "files": "Fichiers"
+  },
+  "sections": {
+    "buttons": {
+      "title": "Boutons",
+      "description": "Quatre variantes et trois tailles. Utilisez LinkButton pour la navigation et Button pour les actions. loading affiche un indicateur de chargement et désactive le bouton.",
+      "code": "<Button variant=\"primary\" size=\"md\" loading={isSaving}>Save</Button>\n<LinkButton href=\"/contact\" variant=\"secondary\">Contact</LinkButton>",
+      "labels": {
+        "primary": "Principal",
+        "secondary": "Secondaire",
+        "ghost": "Discret",
+        "danger": "Danger",
+        "small": "Petit",
+        "medium": "Moyen",
+        "large": "Grand",
+        "loading": "Enregistrement…",
+        "disabled": "Désactivé",
+        "link": "Bouton lien",
+        "icon": "Avec icône"
+      }
+    },
+    "badges": {
+      "title": "Badges et étiquettes",
+      "description": "Les badges indiquent un statut. Les étiquettes montrent une sélection que l’on peut retirer, comme des filtres.",
+      "code": "<Badge tone=\"success\">Paid</Badge>\n<Tag onRemove={() => remove(id)} removeLabel=\"Remove\">React</Tag>",
+      "labels": {
+        "neutral": "Neutre",
+        "primary": "Principal",
+        "info": "Info",
+        "success": "Succès",
+        "warning": "Attention",
+        "danger": "Danger"
+      },
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind",
+        "Zustand",
+        "Zod"
+      ],
+      "remove": "Retirer",
+      "restore": "Rétablir les étiquettes"
+    },
+    "alerts": {
+      "title": "Alertes",
+      "description": "Messages contextuels. danger est annoncé immédiatement par les lecteurs d’écran, les autres types sans interrompre.",
+      "code": "<Alert tone=\"warning\">Your session expires in 5 minutes.</Alert>\n<Note>Prices include taxes.</Note>",
+      "items": {
+        "info": "Une nouvelle version est disponible. Actualisez la page pour en profiter.",
+        "success": "Vos modifications ont été enregistrées.",
+        "warning": "Votre session expire dans 5 minutes.",
+        "danger": "Nous n’avons pas pu traiter votre demande. Veuillez réessayer."
+      },
+      "note": "Note est une indication plus légère, pour un texte d’aide à côté d’un formulaire ou d’un prix."
+    },
+    "typography": {
+      "title": "Typographie",
+      "description": "Heading choisit sa taille selon son niveau ; changez-la avec size quand la structure et l’apparence diffèrent. Text gère la taille et la couleur.",
+      "code": "<Heading level={2}>Section</Heading>\n<Text size=\"sm\" tone=\"muted\">Supporting text</Text>",
+      "headings": [
+        "Titre de niveau 1",
+        "Titre de niveau 2",
+        "Titre de niveau 3",
+        "Titre de niveau 4"
+      ],
+      "lead": "Paragraphe d’introduction : un texte plus grand qui présente une page ou une section.",
+      "body": "Le texte courant est le style de paragraphe par défaut. Il reste confortable sur de longues lectures et adapte son interligne à l’arabe.",
+      "muted": "Texte atténué, pour les dates, les indications et les informations secondaires.",
+      "danger": "Texte de danger, pour les erreurs dans la page.",
+      "success": "Texte de succès, pour les confirmations dans la page."
+    },
+    "forms": {
+      "title": "Formulaires",
+      "description": "FormField ajoute le libellé, la marque « obligatoire » et l’indication ou le message d’erreur, reliés au champ pour l’accessibilité.",
+      "code": "<FormField label=\"E-mail\" htmlFor=\"email\" required error={error}>\n  <Input id=\"email\" type=\"email\" invalid={Boolean(error)} />\n</FormField>",
+      "labels": {
+        "name": "Nom complet",
+        "email": "Adresse e-mail",
+        "country": "Pays",
+        "message": "Message",
+        "plan": "Formule",
+        "planBasic": "Basique",
+        "planPro": "Pro",
+        "planTeam": "Équipe",
+        "terms": "J’accepte les conditions",
+        "notifications": "Notifications par e-mail",
+        "disabled": "Champ désactivé",
+        "submit": "Envoyer"
+      },
+      "placeholders": {
+        "name": "Jane Doe",
+        "email": "name@example.com",
+        "message": "Écrivez quelque chose…",
+        "disabled": "Non modifiable"
+      },
+      "hint": "Nous ne partagerons jamais votre e-mail.",
+      "error": "Veuillez saisir une adresse e-mail valide.",
+      "countries": [
+        "Tunisie",
+        "France",
+        "Maroc",
+        "Algérie",
+        "Canada"
+      ]
+    },
+    "cards": {
+      "title": "Cartes",
+      "description": "Card est la surface de base. Combinez-la avec n’importe quel composant ; utilisez as=\"article\" ou as=\"li\" pour la bonne sémantique.",
+      "code": "<Card as=\"article\" className=\"flex flex-col gap-3\">…</Card>",
+      "items": [
+        {
+          "icon": "globe",
+          "badge": "Langues",
+          "title": "Multilingue",
+          "text": "Langue dans l’URL, sens de lecture pour l’arabe, clés de traduction typées."
+        },
+        {
+          "icon": "moon",
+          "badge": "Thème",
+          "title": "Clair et sombre",
+          "text": "Variables CSS, suit le système, aucun flash au chargement."
+        },
+        {
+          "icon": "lock",
+          "badge": "Sécurité",
+          "title": "Sûr par défaut",
+          "text": "En-têtes de sécurité, session signée, contrôle de l’origine."
+        }
+      ],
+      "action": "En savoir plus"
+    },
+    "tabs": {
+      "title": "Onglets",
+      "description": "Accessibles au clavier : les flèches passent d’un onglet à l’autre, Début et Fin vont au premier et au dernier.",
+      "code": "<Tabs label=\"Settings\" items={[{ id: \"profile\", label: \"Profile\", content: <Profile /> }]} />",
+      "label": "Exemple d’onglets",
+      "items": [
+        {
+          "id": "overview",
+          "label": "Aperçu",
+          "text": "Les onglets permettent de passer d’une vue à l’autre sans quitter la page. Seul le panneau actif est affiché."
+        },
+        {
+          "id": "details",
+          "label": "Détails",
+          "text": "Chaque panneau peut contenir n’importe quoi : texte, formulaires, tableaux ou autres composants."
+        },
+        {
+          "id": "settings",
+          "label": "Réglages",
+          "text": "Passez defaultTab pour ouvrir un onglet précis en premier."
+        }
+      ]
+    },
+    "accordion": {
+      "title": "Accordéon",
+      "description": "Basé sur les éléments natifs details / summary : fonctionne sans JavaScript. exclusive ne garde qu’un seul élément ouvert.",
+      "code": "<Accordion items={[{ title: \"Question\", content: \"Answer\" }]} defaultOpen={0} />",
+      "items": [
+        {
+          "title": "Qu’est-ce que SakuraKit ?",
+          "text": "Un point de départ avec notre structure, nos conventions et les bases dont chaque projet a besoin."
+        },
+        {
+          "title": "Comment démarrer un nouveau projet ?",
+          "text": "Copiez le dossier, lancez npm install, puis modifiez src/lib/site.ts et les variables de couleur."
+        },
+        {
+          "title": "Puis-je supprimer les exemples ?",
+          "text": "Oui : le README liste les fichiers de chaque exemple pour les supprimer sans risque."
+        }
+      ]
+    },
+    "overlays": {
+      "title": "Fenêtres, menus déroulants et infobulles",
+      "description": "Modal et ConfirmDialog utilisent l’élément natif dialog (le focus reste à l’intérieur, Échap pour fermer). Dropdown se ferme avec Échap ou un clic à l’extérieur.",
+      "code": "<Modal open={open} title=\"Details\" closeLabel=\"Close\" onClose={() => setOpen(false)}>…</Modal>",
+      "openModal": "Ouvrir une fenêtre",
+      "modalTitle": "Titre de la fenêtre",
+      "modalText": "Les fenêtres concentrent l’attention sur une seule tâche. Cliquez à l’extérieur, appuyez sur Échap ou utilisez le bouton de fermeture.",
+      "close": "Fermer",
+      "save": "Enregistrer",
+      "openConfirm": "Supprimer l’élément",
+      "confirmTitle": "Supprimer cet élément ?",
+      "confirmText": "Cette action est irréversible.",
+      "confirm": "Supprimer",
+      "cancel": "Annuler",
+      "confirmed": "Élément supprimé.",
+      "dropdown": "Menu déroulant",
+      "dropdownItems": [
+        {
+          "label": "Accueil",
+          "href": "/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact"
+        },
+        {
+          "label": "Paramètres des cookies",
+          "href": "/cookies",
+          "divider": true
+        }
+      ],
+      "tooltipTrigger": "Survolez-moi",
+      "tooltip": "Les infobulles affichent un court texte d’aide."
+    },
+    "navigation": {
+      "title": "Navigation",
+      "description": "Fil d’Ariane (avec JSON-LD pour le référencement), indicateur d’étapes pour les parcours en plusieurs étapes, et pagination centrée sur la page actuelle.",
+      "code": "<Pagination page={3} totalPages={10} href={(page) => `/articles?page=${page}`} label=\"Pages\" previousLabel=\"Previous\" nextLabel=\"Next\" />",
+      "breadcrumbLabel": "Fil d’Ariane",
+      "breadcrumbs": [
+        "Accueil",
+        "Bibliothèque",
+        "Données"
+      ],
+      "stepsLabel": "Progression",
+      "steps": [
+        "Panier",
+        "Coordonnées",
+        "Paiement",
+        "Terminé"
+      ],
+      "paginationLabel": "Pages",
+      "previous": "Précédent",
+      "next": "Suivant"
+    },
+    "data": {
+      "title": "Tableaux, progression et avatars",
+      "description": "DataTable reçoit des colonnes typées avec une fonction d’affichage par cellule. Progress a un libellé accessible ; Avatar affiche les initiales sans image.",
+      "code": "<DataTable columns={columns} rows={users} rowKey={(user) => user.id} striped />",
+      "caption": "Membres de l’équipe",
+      "columns": {
+        "name": "Nom",
+        "role": "Rôle",
+        "status": "Statut",
+        "progress": "Progression"
+      },
+      "rows": [
+        {
+          "id": "1",
+          "name": "Emma Wilson",
+          "role": "Design",
+          "status": "active",
+          "progress": 82
+        },
+        {
+          "id": "2",
+          "name": "Lucas Moreau",
+          "role": "Développement",
+          "status": "away",
+          "progress": 56
+        },
+        {
+          "id": "3",
+          "name": "Sarah Martin",
+          "role": "Gestion de produit",
+          "status": "active",
+          "progress": 94
+        },
+        {
+          "id": "4",
+          "name": "Oliver Grant",
+          "role": "Développement",
+          "status": "offline",
+          "progress": 23
+        }
+      ],
+      "statuses": {
+        "active": "Actif",
+        "away": "Absent",
+        "offline": "Hors ligne"
+      },
+      "progressLabel": "Progression de l’envoi"
+    },
+    "feedback": {
+      "title": "Chargement et états vides",
+      "description": "Spinner pour les courtes attentes, EmptyState quand une liste n’a rien à afficher.",
+      "code": "<EmptyState icon=\"inbox\" title=\"No messages yet\" action={<Button>New message</Button>} />",
+      "emptyTitle": "Aucun message pour l’instant",
+      "emptyAction": "Nouveau message"
+    },
+    "icons": {
+      "title": "Icônes",
+      "description": "Icônes SVG intégrées qui suivent la couleur du texte. Les icônes directionnelles s’inversent en lecture de droite à gauche. Ajoutez les vôtres à l’objet paths dans Icon.tsx.",
+      "code": "<Icon name=\"mail\" size={20} />\n<Icon name=\"alert\" label=\"Warning\" />"
+    }
+  },
+  "guides": {
+    "eyebrow": "Guides",
+    "title": "Comment ça marche",
+    "intro": "Ce qui est déjà intégré, où le trouver et comment l’utiliser dans vos pages.",
+    "sections": {
+      "rendering": {
+        "title": "Rendu et Cache Components",
+        "description": "Cache Components est activé : chaque page est statique par défaut et prégénérée pour chaque langue. Les parties dynamiques se déclarent explicitement.",
+        "points": [
+          "Lire cookies(), headers(), searchParams ou appeler connection() rend cette partie dynamique : entourez-la de <Suspense> pour que le reste de la page reste statique.",
+          "Les parties statiques sont envoyées immédiatement, les parties dynamiques arrivent ensuite (Partial Prerendering, affiché ◐ dans le résultat du build).",
+          "generateStaticParams dans le layout [locale] prégénère chaque page pour chaque langue de LANGUAGES.",
+          "export const instant = false sur une route désactive la navigation instantanée quand une page doit toujours être à jour."
+        ],
+        "files": [
+          "next.config.ts",
+          "src/app/[locale]/layout.tsx"
+        ],
+        "code": "const Page = () => (\n  <>\n    <StaticHero />\n    <Suspense fallback={<Spinner />}>\n      <UserGreeting />\n    </Suspense>\n  </>\n);\n\nconst UserGreeting = async () => {\n  const name = (await cookies()).get(\"name\")?.value;\n  return <p>Hello {name}</p>;\n};"
+      },
+      "api": {
+        "title": "Couche API",
+        "description": "Une seule fonction fetch, deux points d’entrée. Le navigateur ne parle jamais directement au backend : il appelle nos routes /api sur le même domaine.",
+        "points": [
+          "request() définit les en-têtes JSON et transforme toute réponse hors 2xx en ApiError avec code, status et detail.",
+          "serverApi() fonctionne uniquement sur le serveur : elle préfixe API_URL et ajoute Origin, X-Api-Key et l’identifiant de session. L’URL et la clé du backend n’atteignent jamais le navigateur.",
+          "browserApi() appelle /api/* depuis les Client Components ; useApi() y ajoute data / error / loading et annule la requête au démontage.",
+          "Mettez les types dans types.ts et un fichier de service par domaine (articles.ts, users.ts…)."
+        ],
+        "files": [
+          "src/lib/api/http.ts",
+          "src/lib/api/server.ts",
+          "src/lib/api/browser.ts",
+          "src/lib/api/useApi.ts",
+          "src/lib/api/types.ts"
+        ],
+        "code": "export const getArticle = (slug: string) =>\n  serverApi<Article>(`/articles/${slug}`);\n\nconst ArticlePage = async ({ params }: PageProps<\"/[locale]/articles/[slug]\">) => {\n  const article = await getArticle((await params).slug);\n  return <Heading level={1}>{article.title}</Heading>;\n};\n\nconst { data, error, loading } = useApi<Article[]>(\"/articles?mine=1\");"
+      },
+      "caching": {
+        "title": "Cache des données",
+        "description": "Mettez en cache les données communes à tous avec \"use cache\". Choisissez une durée avec cacheLife, une étiquette avec cacheTag, et actualisez à la demande.",
+        "points": [
+          "cacheLife(\"minutes\" | \"hours\" | \"days\" | \"max\") ou { stale, revalidate, expire } en secondes.",
+          "Quand le cache expire, la page est régénérée en arrière-plan : les visiteurs continuent de recevoir la version statique rapide.",
+          "revalidateTag(\"articles\", \"max\") depuis une route API ou un webhook marque les données comme périmées ; updateTag(\"articles\") dans une Server Action les actualise immédiatement pour la personne qui a fait la modification.",
+          "Ne mettez jamais en cache des données personnelles (tout ce qui vient des cookies ou de la session) avec \"use cache\" : elles seraient partagées entre les visiteurs."
+        ],
+        "files": [
+          "src/lib/api/*.ts",
+          "src/components/organisms/Footer/Footer.tsx"
+        ],
+        "code": "import { cacheLife, cacheTag } from \"next/cache\";\n\nexport const getArticles = async () => {\n  \"use cache\";\n  cacheLife(\"hours\");\n  cacheTag(\"articles\");\n  return serverApi<Article[]>(\"/articles\");\n};\n\nexport const POST = async () => {\n  revalidateTag(\"articles\", \"max\");\n  return Response.json({ ok: true });\n};"
+      },
+      "routes": {
+        "title": "Routes API",
+        "description": "Les fichiers de src/app/api exposent des points d’accès au navigateur. La route contact sert de référence : contrôle de l’origine, limite de requêtes, validation, puis service.",
+        "points": [
+          "isSameOrigin(request) refuse les appels d’autres sites (utilise Sec-Fetch-Site, sinon compare Origin et Host).",
+          "createRateLimiter({ limit, windowMs }) compte par session ou par IP et renvoie retryAfterS pour l’en-tête Retry-After. Le compteur est en mémoire : utilisez Redis ou le backend avec plusieurs instances.",
+          "Validez le corps avec le même schéma zod que le formulaire : safeParse, puis 400 en cas d’échec.",
+          "Renvoyez des erreurs { code } pour que le client les associe à des messages traduits."
+        ],
+        "files": [
+          "src/app/api/contact/route.ts",
+          "src/lib/server/request.ts",
+          "src/lib/server/rateLimit.ts"
+        ],
+        "code": "const limiter = createRateLimiter({ limit: 5, windowMs: 10 * 60 * 1000 });\n\nexport const POST = async (request: Request) => {\n  if (!isSameOrigin(request)) return Response.json({ code: \"FORBIDDEN\" }, { status: 403 });\n  const { allowed } = limiter.hit((await getSessionId()) ?? \"anonymous\");\n  if (!allowed) return Response.json({ code: \"RATE_LIMITED\" }, { status: 429 });\n  const parsed = schema.safeParse(await request.json().catch(() => null));\n  if (!parsed.success) return Response.json({ code: \"VALIDATION\" }, { status: 400 });\n  return Response.json(await createThing(parsed.data));\n};"
+      },
+      "cookies": {
+        "title": "Cookies et consentement",
+        "description": "Une configuration pensée pour le RGPD : cookies essentiels toujours, préférences enregistrées seulement après « Tout accepter ». Le bandeau et la page des cookies sont déjà en place.",
+        "points": [
+          "CookieBanner s’affiche jusqu’à ce qu’un choix soit fait ; changer de page compte comme « essentiels uniquement ».",
+          "useConsent() renvoie \"all\", \"essential\", null (pas encore de choix) ou undefined (rendu serveur).",
+          "Avant d’enregistrer une préférence (thème, langue, mise en page…), vérifiez preferencesAllowed(). saveConsent(\"essential\") efface aussi ce qui était enregistré.",
+          "Le proxy supprime le cookie NEXT_LOCALE quand les préférences ne sont pas autorisées.",
+          "Ajoutez chaque nouveau cookie à cookies.rows dans les messages : la page /cookies affiche ce tableau."
+        ],
+        "files": [
+          "src/lib/consent.ts",
+          "src/lib/useConsent.ts",
+          "src/components/organisms/CookieBanner",
+          "src/app/[locale]/cookies/page.tsx"
+        ],
+        "code": "const consent = useConsent();\n\nconst remember = (layout: string) => {\n  if (!preferencesAllowed()) return;\n  localStorage.setItem(\"layout\", layout);\n};\n\nif (consent === null) return <Note>Choose your cookie settings first.</Note>;"
+      },
+      "session": {
+        "title": "Session anonyme",
+        "description": "Chaque visiteur reçoit un cookie de session anonyme signé en HMAC, créé et renouvelé par le proxy. Il permet de relier des requêtes à un visiteur sans compte.",
+        "points": [
+          "Cookie <SITE_KEY>_sid : httpOnly, SameSite=Lax, 24 h, renouvelé après 1 h. Secure en production sauf si COOKIE_SECURE=false.",
+          "getSessionId() le lit dans les Server Components et les routes API (et rend le code dynamique).",
+          "getClientContext() renvoie { sessionId, ip } à transmettre au backend ; l’IP n’est prise en compte que si TRUST_PROXY=true.",
+          "SESSION_SECRET est obligatoire en production : sans lui, le site refuse de servir les pages. Le changer met fin à toutes les sessions."
+        ],
+        "files": [
+          "src/proxy.ts",
+          "src/lib/server/session.ts",
+          "src/lib/server/request.ts"
+        ],
+        "code": "const client = await getClientContext();\nconst order = await serverApi<Order>(\"/orders\", { method: \"POST\", body }, client ?? undefined);"
+      },
+      "i18n": {
+        "title": "Traductions et sens de lecture",
+        "description": "next-intl avec la langue dans chaque URL (/en, /fr, /ja…). Les clés sont typées d’après en.json : une faute de frappe devient une erreur de build.",
+        "points": [
+          "Les pages et les organisms traduisent : getTranslations() sur le serveur, useTranslations() dans les composants. Les atoms et molecules ne reçoivent que des textes.",
+          "Les textes d’interface sont dans src/messages/<locale>.json ; les contenus plus longs dans src/content/<locale>/<page>.json, chargés avec getContent().",
+          "Les Client Components ne reçoivent que les groupes listés dans NextIntlClientProvider (layout.tsx).",
+          "Utilisez Link, redirect et useRouter de @/i18n/navigation pour conserver la langue. Utilisez les classes ms-/me-/start-/end- pour que la mise en page s’inverse en arabe.",
+          "Choisissez les langues avec LANGUAGES dans src/lib/site.ts : tout code de langue fonctionne, la première est celle par défaut, et avec une seule langue le sélecteur est masqué. Ce qui n’est pas encore traduit s’affiche en anglais.",
+          "npm run check:i18n échoue quand une clé manque dans une langue."
+        ],
+        "files": [
+          "src/i18n/routing.ts",
+          "src/messages/*.json",
+          "src/content/*",
+          "src/lib/content.ts",
+          "scripts/check-i18n.mjs"
+        ],
+        "code": "const t = await getTranslations(\"contact\");\n<PageHeader title={t(\"title\")} subtitle={t(\"intro\")} />\n\nconst t = useTranslations(\"cart\");\nt(\"items\", { count: 3 });\n\n<Link href=\"/contact\">…</Link>"
+      },
+      "seo": {
+        "title": "Référencement (SEO)",
+        "description": "Chaque page reçoit ses liens canonical et hreflang et ses balises Open Graph et Twitter grâce à une seule fonction. Le plan du site, robots et l’image de partage sont générés.",
+        "points": [
+          "export const generateMetadata = () => pageMetadata({ path, title, description }) dans chaque page.",
+          "Ajoutez les chemins publics à sitemapPaths et les privés à privatePaths dans src/lib/site.ts.",
+          "<JsonLd data={…} /> pour les données structurées ; Breadcrumbs ajoute déjà BreadcrumbList.",
+          "SEO_INDEXING=false en préproduction : robots.txt bloque tout et chaque page est en noindex.",
+          "robots: noIndex dans les metadata d’une page masque cette page (résultats de recherche, pages de compte…)."
+        ],
+        "files": [
+          "src/lib/seo.ts",
+          "src/lib/siteUrl.ts",
+          "src/app/sitemap.ts",
+          "src/app/robots.ts",
+          "src/app/[locale]/opengraph-image.tsx"
+        ],
+        "code": "export const generateMetadata = async (): Promise<Metadata> => {\n  const t = await getTranslations(\"contact\");\n  return pageMetadata({ path: \"/contact\", title: t(\"title\"), description: t(\"intro\") });\n};"
+      },
+      "validation": {
+        "title": "Formulaires et validation",
+        "description": "react-hook-form pour l’interface, zod pour les règles, et le même schéma sur le serveur. ContactForm est l’exemple complet.",
+        "points": [
+          "Schéma dans src/lib/forms/<name>.ts ; les messages d’erreur sont des clés de traduction (\"tooShort\", \"email\"), pas du texte.",
+          "useForm({ resolver: zodResolver(schema) }) et register() sur Input / Select / Textarea ; affichez les erreurs avec FormField.",
+          "Envoyez avec browserApi() ; associez le status ou le code d’ApiError à une Alert traduite.",
+          "La route API valide à nouveau avec safeParse : ne faites jamais confiance au navigateur."
+        ],
+        "files": [
+          "src/lib/forms/contact.ts",
+          "src/components/organisms/ContactForm",
+          "src/app/api/contact/route.ts"
+        ],
+        "code": "export const signupSchema = z.object({\n  email: z.email(\"email\"),\n  password: z.string().min(8, \"tooShort\"),\n});\n\nconst { register, handleSubmit, formState: { errors } } = useForm({\n  resolver: zodResolver(signupSchema),\n});"
+      },
+      "state": {
+        "title": "État côté client",
+        "description": "Zustand pour l’état partagé entre Client Components. Les stores persistants sont restaurés après le montage : le HTML du serveur et le premier rendu correspondent toujours.",
+        "points": [
+          "Créez les stores dans src/lib/stores/ avec persist() et skipHydration: true.",
+          "Déclarez chaque store persistant dans StoreHydrator, qui appelle persist.rehydrate() une fois côté client.",
+          "localStorage pour ce qu’il faut conserver (panier), sessionStorage pour une seule visite (commande en cours).",
+          "Les préférences personnelles qui y sont enregistrées doivent respecter le consentement (voir Cookies et consentement)."
+        ],
+        "files": [
+          "src/lib/stores/preferences.ts",
+          "src/lib/StoreHydrator.tsx"
+        ],
+        "code": "export const useCartStore = create<CartState>()(\n  persist((set) => ({ items: [], add: (item) => set((s) => ({ items: [...s.items, item] })) }), {\n    name: `${SITE_KEY}-cart`,\n    skipHydration: true,\n  }),\n);\n\nconst count = useCartStore((state) => state.items.length);"
+      },
+      "security": {
+        "title": "Sécurité",
+        "description": "Des réglages par défaut réfléchis pour qu’un nouveau projet démarre en sécurité.",
+        "points": [
+          "En-têtes de sécurité pour toutes les routes dans next.config.ts : nosniff, frame-ancestors none, HSTS, Permissions-Policy, Referrer-Policy.",
+          "import \"server-only\" dans les fichiers qui contiennent des secrets : les importer depuis un Client Component fait échouer le build.",
+          "Seules les variables NEXT_PUBLIC_* atteignent le navigateur : n’y mettez jamais de secret.",
+          "Contrôle de l’origine et limite de requêtes sur chaque route POST ; validez tout avec zod.",
+          "poweredByHeader est désactivé ; l’image Docker utilise un utilisateur non root."
+        ],
+        "files": [
+          "next.config.ts",
+          "src/proxy.ts",
+          "src/lib/server/*"
+        ],
+        "code": "import \"server-only\";\n\nconst API_KEY = process.env.API_KEY;"
+      },
+      "deploy": {
+        "title": "Environnement et déploiement",
+        "description": "Les réglages viennent des variables d’environnement, documentées dans .env.example. L’image Docker utilise la sortie standalone de Next.",
+        "points": [
+          "En local : copiez .env.example vers .env.local. Obligatoire en production : SESSION_SECRET (et API_URL dès que vous appelez un backend).",
+          "Les variables de build (API_URL, APP_ORIGIN, SITE_URL, SEO_INDEXING…) sont des arguments de build Docker ; les secrets vont dans .env.docker à l’exécution.",
+          "Derrière un proxy d’entreprise, définissez CA_BUNDLE pour que npm ci et les appels API acceptent son certificat.",
+          "GET /api/health renvoie { status: \"ok\" } pour les répartiteurs de charge et la surveillance.",
+          "npm run check lance lint, le contrôle des types et celui des traductions : exécutez-le avant chaque push."
+        ],
+        "files": [
+          ".env.example",
+          "Dockerfile",
+          "docker-compose.yml",
+          "src/app/api/health/route.ts"
+        ],
+        "code": "cp .env.example .env.local\nnpm run check && npm run build\n\ndocker compose build && docker compose up -d\ncurl http://localhost:3000/api/health"
+      }
+    },
+    "theming": {
+      "title": "Personnaliser le thème",
+      "description": "Toutes les couleurs, les ombres et les arrondis du site viennent d’un seul bloc de variables CSS en haut de src/app/globals.css. Les composants n’utilisent jamais de couleurs brutes : changer d’identité visuelle revient à modifier ce bloc, sans toucher aux composants.",
+      "swatchesTitle": "Variables de couleur",
+      "swatchesText": "Ces échantillons utilisent les vraies variables : activez le mode sombre dans l’en-tête pour voir les deux valeurs.",
+      "tokens": {
+        "primary": "Boutons, liens, contours de focus, onglet actif, interrupteur, progression",
+        "primaryHover": "Survol des éléments principaux et des liens colorés",
+        "primarySoft": "Teinte légère derrière les icônes et les éléments sélectionnés (dérivée de primary)",
+        "background": "Fond de page",
+        "surface": "Cartes, champs, en-tête, fenêtres",
+        "heading": "Titres et texte important",
+        "foreground": "Texte courant",
+        "mutedForeground": "Texte secondaire, indications, dates",
+        "muted": "Fonds discrets : en-tête de tableau, blocs de code",
+        "border": "Bordures des cartes et des sections",
+        "input": "Bordures des champs de formulaire",
+        "band": "Bandeau sombre : accueil et pied de page",
+        "info": "Alertes et badges d’information",
+        "success": "Alertes et badges de succès, confirmations",
+        "warning": "Alertes et badges d’avertissement",
+        "danger": "Erreurs, boutons de suppression, alertes de danger"
+      },
+      "stepsTitle": "Changer le thème en 4 étapes",
+      "steps": [
+        {
+          "title": "Ouvrez les variables",
+          "text": "Ouvrez src/app/globals.css. Le bloc :root en haut contient toutes les variables, une par ligne.",
+          "code": ":root {\n  color-scheme: light dark;\n  --sakura-background: light-dark(#fbf8fe, #0f0a18);\n  --sakura-primary: light-dark(#7c3aed, #c4a1ff);\n  …\n}"
+        },
+        {
+          "title": "Définissez vos couleurs",
+          "text": "Chaque variable s’écrit light-dark(<valeur claire>, <valeur sombre>). Changez les deux valeurs sur la même ligne. Commencez par --sakura-primary, --sakura-primary-hover et --sakura-primary-end (la fin du dégradé) : elles pilotent l’essentiel de l’interface.",
+          "code": "--sakura-primary: light-dark(#1d4ed8, #93c5fd);\n--primary-hover: light-dark(#1e40af, #bfdbfe);\n--primary-end: light-dark(#4338ca, #a5b4fc);"
+        },
+        {
+          "title": "Ajustez les surfaces, le texte et le bandeau",
+          "text": "Adaptez --sakura-background, --sakura-surface, --sakura-heading, --sakura-foreground et --sakura-band à votre marque. Les teintes légères (bg-primary-soft, bg-danger-soft…) sont calculées automatiquement à partir de ces valeurs.",
+          "code": "--sakura-band: light-dark(#172554, #0b1229);\n--heading: light-dark(#1e1b4b, #ffffff);"
+        },
+        {
+          "title": "Formes et polices",
+          "text": "--sakura-radius définit les arrondis de chaque élément rounded-sm. Les polices sont chargées avec next/font dans src/app/[locale]/layout.tsx : changez les imports et gardez les variables --font-latin / --font-display (titres) / --font-arabic.",
+          "code": "--sakura-radius: 8px;\n\nconst latin = Inter({ variable: \"--font-latin\", subsets: [\"latin\"] });"
+        }
+      ],
+      "recipesTitle": "Modifications courantes",
+      "recipes": [
+        {
+          "title": "Couleurs unies, sans dégradé",
+          "text": "Mettez GRADIENTS à false dans src/lib/site.ts pour tout le site, ou ajoutez data-gradients=\"off\" sur un conteneur pour cette partie seulement.",
+          "code": "export const GRADIENTS: boolean = false;\n\n<div data-gradients=\"off\">…</div>"
+        },
+        {
+          "title": "Ajouter une couleur",
+          "text": "Déclarez la variable dans :root, puis exposez-la à Tailwind dans @theme inline. Vous obtenez bg-highlight, text-highlight, border-highlight…",
+          "code": ":root {\n  --highlight: light-dark(#f97316, #fb923c);\n}\n\n@theme inline {\n  --color-highlight: var(--highlight);\n}"
+        },
+        {
+          "title": "Clair ou sombre uniquement",
+          "text": "Donnez une seule valeur à color-scheme dans :root et retirez ThemeToggle du Header.",
+          "code": ":root {\n  color-scheme: light;\n}"
+        },
+        {
+          "title": "Un ajustement ponctuel en mode sombre",
+          "text": "La variante dark: suit à la fois le réglage du système et le bouton. Préférez une variable si l’ajustement se répète.",
+          "code": "<div className=\"border-border dark:border-primary\">…</div>"
+        },
+        {
+          "title": "Ombres",
+          "text": "shadow-card et shadow-lift sont construites à partir de --sakura-shadow-color, --sakura-shadow-color-soft et --sakura-shadow-color-strong, avec une valeur claire et une valeur sombre chacune.",
+          "code": "--sakura-shadow-color: light-dark(rgb(17 24 39 / 0.22), rgb(0 0 0 / 0.6));"
+        }
+      ],
+      "rulesTitle": "Règles",
+      "rules": [
+        "Utilisez uniquement les classes liées aux variables (bg-surface, text-heading, border-border, bg-primary…), jamais de couleurs hex ni de classes Tailwind comme bg-blue-600 dans les composants.",
+        "Gardez les noms des variables : les composants en dépendent. Changez les valeurs, pas les noms.",
+        "Vérifiez le contraste après avoir changé --sakura-primary : --sakura-primary-foreground doit rester lisible dessus et sur --sakura-primary-end, en clair comme en sombre.",
+        "ThemeScript applique le choix du visiteur avant le premier affichage : aucun flash. Sans choix enregistré, le site suit le système.",
+        "L’impression utilise toujours les valeurs claires, et le bandeau devient blanc."
+      ],
+      "code": ":root {\n  --sakura-primary: light-dark(#1d4ed8, #93c5fd);\n  --sakura-primary-hover: light-dark(#1e40af, #bfdbfe);\n  --sakura-primary-end: light-dark(#4338ca, #a5b4fc);\n  --sakura-band: light-dark(#172554, #0b1229);\n  --sakura-radius: 8px;\n}"
+    }
+  }
+}

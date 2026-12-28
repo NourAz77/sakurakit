@@ -1,0 +1,121 @@
+{
+  "metadata": {
+    "title": "SakuraKit",
+    "description": "开箱即用的 Next.js 基础框架：多语言、主题、SEO、表单和 API。"
+  },
+  "common": {
+    "breadcrumbs": "面包屑导航",
+    "skipToContent": "跳到正文",
+    "close": "关闭",
+    "cancel": "取消",
+    "confirm": "确认",
+    "loading": "加载中…"
+  },
+  "header": {
+    "menu": "主菜单",
+    "nav": {
+      "home": "首页",
+      "contact": "联系我们"
+    },
+    "switchLanguage": "切换语言",
+    "theme": "切换主题"
+  },
+  "footer": {
+    "tagline": "Next.js 项目所需的一切，从第一天起就准备就绪。",
+    "help": "常用链接",
+    "links": {
+      "contact": "联系我们",
+      "cookies": "Cookie 设置"
+    },
+    "rights": "© {year} {name} — 保留所有权利"
+  },
+  "contact": {
+    "title": "联系我们",
+    "intro": "有疑问吗？给我们留言，我们会尽快回复您。",
+    "fields": {
+      "name": "姓名",
+      "email": "电子邮箱",
+      "subject": "主题",
+      "message": "留言"
+    },
+    "placeholders": {
+      "name": "例如：Emma Wilson",
+      "email": "name@example.com",
+      "subject": "您想咨询什么？",
+      "message": "请输入留言…"
+    },
+    "errors": {
+      "required": "此项为必填项。",
+      "tooShort": "内容太短。",
+      "tooLong": "内容太长。",
+      "email": "电子邮箱地址无效。"
+    },
+    "submit": "发送",
+    "sent": "您的留言已发送。",
+    "failed": "发送失败，请重试。",
+    "rateLimited": "留言过于频繁，请几分钟后再试。"
+  },
+  "notFound": {
+    "title": "页面未找到",
+    "text": "您访问的页面不存在或已被移动。",
+    "home": "返回首页"
+  },
+  "serverError": {
+    "title": "服务暂时不可用",
+    "text": "目前无法加载此页面，请稍后再试。",
+    "retry": "重试"
+  },
+  "cookies": {
+    "bannerTitle": "Cookie 与本地存储",
+    "bannerText": "本网站使用运行所必需的 Cookie。经您同意后，还会记住您的显示偏好（语言、主题）。不使用广告或跟踪 Cookie。<link>了解更多</link>",
+    "acceptAll": "全部接受",
+    "essentialOnly": "仅限必需",
+    "title": "Cookie 设置",
+    "intro": "本网站在您的浏览器中存储的 Cookie 和数据，以及您的选择。",
+    "columns": {
+      "name": "名称",
+      "purpose": "用途",
+      "duration": "保存时间",
+      "kind": "类型"
+    },
+    "rows": [
+      {
+        "name": "app_sid",
+        "purpose": "用于保护您对本网站请求的匿名会话。",
+        "duration": "24 小时",
+        "kind": "必需"
+      },
+      {
+        "name": "app_consent",
+        "purpose": "记住您的 Cookie 选择。",
+        "duration": "6 个月",
+        "kind": "必需"
+      },
+      {
+        "name": "app-preferences",
+        "purpose": "界面偏好（本地存储）。",
+        "duration": "直到删除",
+        "kind": "必需"
+      },
+      {
+        "name": "NEXT_LOCALE",
+        "purpose": "记住您上次选择的语言。",
+        "duration": "浏览器会话期间",
+        "kind": "偏好"
+      },
+      {
+        "name": "theme",
+        "purpose": "记住浅色或深色模式（本地存储）。",
+        "duration": "直到删除",
+        "kind": "偏好"
+      }
+    ],
+    "noTracking": "本网站不使用广告、分析或跟踪 Cookie。如果您选择“仅限必需”，您的语言和主题偏好将不会被保存。",
+    "preferencesTitle": "您的选择",
+    "current": "当前选择：",
+    "choiceAll": "已全部接受",
+    "choiceEssential": "仅限必需",
+    "choiceNone": "尚未保存选择",
+    "saved": "您的选择已保存。"
+  }
+}
